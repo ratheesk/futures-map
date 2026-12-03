@@ -1,0 +1,394 @@
+{
+ "source": "UGC Student Handbook 2025/2026, G.C.E. (Ordinary Level) Examination requirements, pp. 149-150",
+ "grades": "S = ordinary pass, C = credit, B = very good pass",
+ "rows": [
+  {
+   "codes": [
+    "011G"
+   ],
+   "course": "Quantity Surveying",
+   "grades": {
+    "English": "C",
+    "Maths": "C",
+    "Science": "S"
+   },
+   "sinhalaOrTamil": false,
+   "page": 156
+  },
+  {
+   "codes": [
+    "020S"
+   ],
+   "course": "Arts (SP) Mass Media",
+   "grades": {
+    "English": "S"
+   },
+   "sinhalaOrTamil": false,
+   "page": 156
+  },
+  {
+   "codes": [
+    "041S"
+   ],
+   "course": "Arts (SP) Performing Arts",
+   "grades": {
+    "English": "S"
+   },
+   "sinhalaOrTamil": false,
+   "page": 156
+  },
+  {
+   "codes": [
+    "023G"
+   ],
+   "course": "Architecture",
+   "grades": {
+    "English": "S",
+    "Maths": "C"
+   },
+   "sinhalaOrTamil": false,
+   "page": 156
+  },
+  {
+   "codes": [
+    "024G"
+   ],
+   "course": "Design",
+   "grades": {
+    "English": "S",
+    "Maths": "C",
+    "Science": "C"
+   },
+   "sinhalaOrTamil": false,
+   "page": 156
+  },
+  {
+   "codes": [
+    "025A",
+    "025B",
+    "025E"
+   ],
+   "course": "Law",
+   "grades": {
+    "Sinhala": "C",
+    "English": "C",
+    "Tamil": "C"
+   },
+   "sinhalaOrTamil": true,
+   "page": 156
+  },
+  {
+   "codes": [
+    "027D"
+   ],
+   "course": "Management and Information Technology (MIT)",
+   "grades": {
+    "English": "C",
+    "Maths": "B"
+   },
+   "sinhalaOrTamil": false,
+   "page": 156
+  },
+  {
+   "codes": [
+    "029W"
+   ],
+   "course": "Communication Studies",
+   "grades": {
+    "English": "C"
+   },
+   "sinhalaOrTamil": false,
+   "page": 156
+  },
+  {
+   "codes": [
+    "030G"
+   ],
+   "course": "Urban Informatics and Planning",
+   "grades": {
+    "English": "B",
+    "Maths": "C"
+   },
+   "sinhalaOrTamil": false,
+   "page": 156
+  },
+  {
+   "codes": [
+    "034G"
+   ],
+   "course": "Fashion Design & Product Development",
+   "grades": {
+    "English": "C",
+    "Maths": "C",
+    "Science": "C"
+   },
+   "sinhalaOrTamil": false,
+   "page": 156
+  },
+  {
+   "codes": [
+    "037A",
+    "037B",
+    "037C",
+    "037E",
+    "037F",
+    "037H"
+   ],
+   "course": " Nursing",
+   "grades": {
+    "English": "S"
+   },
+   "sinhalaOrTamil": false,
+   "page": 156
+  },
+  {
+   "codes": [
+    "038K",
+    "038R"
+   ],
+   "course": "Information and Communication Technology (ICT)",
+   "grades": {
+    "English": "C",
+    "Maths": "C"
+   },
+   "sinhalaOrTamil": false,
+   "page": 156
+  },
+  {
+   "codes": [
+    "051B",
+    "051C",
+    "051E",
+    "051F"
+   ],
+   "course": "Pharmacy",
+   "grades": {
+    "English": "S"
+   },
+   "sinhalaOrTamil": false,
+   "page": 156
+  },
+  {
+   "codes": [
+    "052B",
+    "052C",
+    "052E",
+    "052F"
+   ],
+   "course": "Medical Laboratory Sciences",
+   "grades": {
+    "English": "S"
+   },
+   "sinhalaOrTamil": false,
+   "page": 156
+  },
+  {
+   "codes": [
+    "053B"
+   ],
+   "course": "Radiography",
+   "grades": {
+    "English": "S"
+   },
+   "sinhalaOrTamil": false,
+   "page": 156
+  },
+  {
+   "codes": [
+    "054A",
+    "054B"
+   ],
+   "course": "Physiotherapy",
+   "grades": {
+    "English": "S"
+   },
+   "sinhalaOrTamil": false,
+   "page": 156
+  },
+  {
+   "codes": [
+    "056G"
+   ],
+   "course": "Facilities Management",
+   "grades": {
+    "English": "C",
+    "Maths": "C",
+    "Science": "C"
+   },
+   "sinhalaOrTamil": false,
+   "page": 156
+  },
+  {
+   "codes": [
+    "075U"
+   ],
+   "course": "Industrial Information Technology",
+   "grades": {
+    "English": "C",
+    "Maths": "C"
+   },
+   "sinhalaOrTamil": false,
+   "page": 156
+  },
+  {
+   "codes": [
+    "083D"
+   ],
+   "course": "Speech & Hearing Sciences",
+   "grades": {
+    "English": "S"
+   },
+   "sinhalaOrTamil": false,
+   "page": 156
+  },
+  {
+   "codes": [
+    "091G"
+   ],
+   "course": "Information Technology & Management",
+   "grades": {
+    "English": "C",
+    "Maths": "C"
+   },
+   "sinhalaOrTamil": false,
+   "page": 156
+  },
+  {
+   "codes": [
+    "095F"
+   ],
+   "course": "Green Technology",
+   "grades": {
+    "English": "C"
+   },
+   "sinhalaOrTamil": false,
+   "page": 156
+  },
+  {
+   "codes": [
+    "096C",
+    "096L",
+    "096T"
+   ],
+   "course": "Information Systems",
+   "grades": {
+    "English": "C",
+    "Maths": "C"
+   },
+   "sinhalaOrTamil": false,
+   "page": 156
+  },
+  {
+   "codes": [
+    "097G"
+   ],
+   "course": "Landscape Architecture",
+   "grades": {
+    "English": "S",
+    "Maths": "C"
+   },
+   "sinhalaOrTamil": false,
+   "page": 156
+  },
+  {
+   "codes": [
+    "098D",
+    "098E",
+    "098H",
+    "098L"
+   ],
+   "course": "Translation Studies",
+   "grades": {
+    "Sinhala": "B",
+    "English": "B",
+    "Tamil": "B"
+   },
+   "sinhalaOrTamil": true,
+   "page": 156
+  },
+  {
+   "codes": [
+    "107L"
+   ],
+   "course": "Business Management",
+   "grades": {
+    "English": "C",
+    "Maths": "C",
+    "Science": "C"
+   },
+   "sinhalaOrTamil": false,
+   "page": 157
+  },
+  {
+   "codes": [
+    "109G"
+   ],
+   "course": "Science",
+   "grades": {
+    "Maths": "C"
+   },
+   "sinhalaOrTamil": false,
+   "page": 157
+  },
+  {
+   "codes": [
+    "110D"
+   ],
+   "course": "Engineering",
+   "grades": {
+    "English": "C",
+    "Maths": "C"
+   },
+   "sinhalaOrTamil": false,
+   "page": 157
+  },
+  {
+   "codes": [
+    "128C"
+   ],
+   "course": "Technology",
+   "grades": {
+    "Maths": "C"
+   },
+   "sinhalaOrTamil": false,
+   "page": 157
+  },
+  {
+   "codes": [
+    "132U"
+   ],
+   "course": "Language & Applied",
+   "grades": {
+    "English": "C",
+    "Maths": "C"
+   },
+   "sinhalaOrTamil": false,
+   "page": 157
+  },
+  {
+   "codes": [
+    "136L"
+   ],
+   "course": "Science",
+   "grades": {
+    "English": "C"
+   },
+   "sinhalaOrTamil": false,
+   "page": 157
+  },
+  {
+   "codes": [
+    "137A"
+   ],
+   "course": "Education",
+   "grades": {
+    "Sinhala": "C",
+    "English": "S",
+    "Maths": "C",
+    "Science": "C"
+   },
+   "sinhalaOrTamil": false,
+   "page": 157
+  }
+ ]
+}

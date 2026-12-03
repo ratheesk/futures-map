@@ -98,3 +98,12 @@ dialog a { color: #c4b5fd; }
 }
 .panel .rule { font-size: 13px; background: rgba(255,255,255,.03); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; margin: 6px 0; }
 .panel .warn { color: #fbbf24; font-size: 13px; border: 1px solid rgba(251,191,36,.35); background: rgba(251,191,36,.08); border-radius: 8px; padding: 8px 12px; margin-top: 12px; }
+.offers { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 4px; }
+.offers th { text-align: left; font: 600 10.5px var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--dim); padding: 6px 4px; border-bottom: 1px solid var(--line2); }
+.offers td { padding: 7px 4px; border-bottom: 1px solid var(--line); vertical-align: top; color: var(--soft); }
+.offers td.z { text-align: right; white-space: nowrap; color: var(--text); font-variant-numeric: tabular-nums; }
+.offers small, .panel .dim { color: var(--dim); font-size: 11.5px; }
+.units { margin: 4px 0 0 18px; color: var(--soft); font-size: 13px; columns: 1; }
+.units li { margin: 2px 0; }
+.centre { padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 13px; }
+.centre .dim { margin-top: 2px; line-height: 1.5; }

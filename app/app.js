@@ -337,7 +337,12 @@
       h += kindLine('State university degree', COL.course) + `<h2>${esc(d.name)}</h2>`;
       h += `<div class="metrics">${metric(d.universities.length, 'universities')}${metric(fmt(sumTitles(gs)), 'job titles it leads to')}</div>`;
       h += `<h3>A/L stream</h3><div class="chips">${d.streams.map((s) => chip(s === 'any' ? 'any' : 's:' + s, s === 'any' ? 'Several streams (subject rules below)' : streamName(s))).join('')}</div>`;
-      h += `<h3>Offered at</h3><p class="lede">${d.universities.map(esc).join('<br>')}</p>`;
+      h += offersTable(d);
+      if (d.ol) {
+        const g = Object.entries(d.ol.grades).filter(([k]) => !(d.ol.sinhalaOrTamil && (k === 'Sinhala' || k === 'Tamil')));
+        const lang = d.ol.sinhalaOrTamil ? [`Sinhala or Tamil Language ${GRADE[d.ol.grades.Sinhala || d.ol.grades.Tamil]}`] : [];
+        h += `<h3>O/L grades needed</h3><p class="lede">${[...g.map(([k, v]) => `${k} ${GRADE[v]}`), ...lang].map(esc).join(', ')}</p>`;
+      }
       h += `<h3>Leads to</h3><div class="chips">${gs.map((g) => chip(g.id, g.label)).join('')}</div>`;
       h += `<h3>Entry rules</h3>`;
       if (d.rules.length) {
@@ -359,8 +364,10 @@
       h += `<div class="metrics">${metric('L' + d.levels.join(', '), 'NVQ levels')}${metric(d.centres, d.centres === 1 ? 'training centre' : 'training centres')}${metric(ds.length, 'districts')}</div>`;
       h += `<h3>Who can join</h3><p class="lede">${Object.entries(d.entry).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${esc(ENTRY_LABEL[k] || k)}: ${v}`).join('<br>')}</p>`;
       h += `<h3>Leads to</h3><div class="chips">${gs.map((g) => chip(g.id, g.label)).join('')}</div>`;
-      h += `<h3>Where it is offered</h3><p class="lede">${ds.map(([k, v]) => (k === district ? `<b>${esc(k)} (${v})</b>` : `${esc(k)} (${v})`)).join(', ')}</p>`;
-      h += `<p class="note">Source: TVEC accredited course register (TVET Guide 2026). Numbers are course offerings: one centre may offer a course at several levels or in several languages.</p>`;
+      h += centreTable(d);
+      if (d.units.length) h += `<h3>What you learn</h3><ul class="units">${d.units.map((u) => `<li>${esc(u)}</li>`).join('')}</ul><p class="note">Units of the National Competency Standard for this course.</p>`;
+      h += `<h3>Districts</h3><p class="lede">${ds.map(([k, v]) => (k === district ? `<b>${esc(k)} (${v})</b>` : `${esc(k)} (${v})`)).join(', ')}</p>`;
+      h += `<p class="note">Source: TVEC accredited course register (TVET Guide), read ${esc(M.nvqRead || '2026-12-03')}. Phone numbers from a May 2026 copy of the register: call the centre to check intake dates.</p>`;
     } else if (n.type === 'gov') {
       const gs = groupsOf(d.isco);
       h += kindLine('Public service or profession', COL.gov) + `<h2>${esc(d.name)}</h2><p class="lede">${esc(d.what)}</p>`;
@@ -384,6 +391,7 @@
       const label = { root: 'Start here', stage: 'Starting point', stream: 'A/L stream', any: 'A/L', sector: 'NVQ sector', govlevel: 'Public service and professions', work: 'Starting point' }[n.type];
       h += kindLine(label, colorOf(n)) + `<h2>${esc(n.label)}</h2>`;
       h += `<div class="metrics">${metric(ks.length, n.type === 'root' ? 'pathways' : 'options')}${metric(gs.length, 'job families')}${metric(fmt(sumTitles(gs)), 'job titles')}</div>`;
+      if (n.type === 'stream' || n.type === 'any') h += admissionNote();
       if (n.type === 'stream') h += `<p class="note">Plus the ${kids.get('any').length} degree courses open to students from several streams (each has its own subject rules).</p>`;
       if (n.id === 'st:pre') h += `<p class="note">NVQ courses whose entry is "up to grade 8", "up to grade 9" or "studied up to O/L": an O/L pass is not required. Source: TVEC register.</p>`;
       if (n.type === 'work') h += `<p class="note">Elementary jobs (ISCO skill level 1) need primary schooling and are learned on the job. Many lead on to NVQ courses later.</p>`;
@@ -412,6 +420,52 @@
   const levels = (c) => (c.levels.length ? ' · L' + (c.levels.length > 1 ? Math.min(...c.levels) + '-' + Math.max(...c.levels) : c.levels[0]) : '');
   const streamName = (s) => (M.streams.find((x) => x.id === s) || {}).name || s;
   const tierShort = (t) => ({ start: 'On the job', nvq: 'NVQ 3-4', diploma: 'Diploma', degree: 'Degree', senior: 'Degree +' }[t]);
+
+
+
+  // ------------------------------------------------------------------ NVQ centres
+  const ENTRY_SHORT = { 'None': 'No qualification', 'Upto grade 8': 'Grade 8', 'Upto grade 9': 'Grade 9', 'Upto O/L': 'Up to O/L', 'Pass O/L': 'O/L pass', 'Pass A/L': 'A/L pass', 'Other': 'Other', 'Not Found': 'Not stated' };
+  function centreTable(d) {
+    if (!district) return `<h3>Where to train</h3><p class="lede">Offered at ${d.centres} ${d.centres === 1 ? 'centre' : 'centres'}. Choose your district at the bottom of the screen to see the centres near you.</p>`;
+    const rows = d.offers.filter((o) => M.centres[o[0]].district === district);
+    if (!rows.length) return `<h3>Where to train in ${esc(district)}</h3><p class="lede">Not offered in ${esc(district)} at the moment. See the districts below.</p>`;
+    const by = new Map();
+    for (const o of rows) { if (!by.has(o[0])) by.set(o[0], []); by.get(o[0]).push(o); }
+    const html = [...by].map(([ci, os]) => {
+      const c = M.centres[ci];
+      const lines = os.map((o) => `${esc(o[1])}, ${esc(o[2])} months, ${esc(o[3])}, ${esc(o[4].toLowerCase())}. Entry: ${esc(ENTRY_SHORT[o[5]] || o[5])}`).join('<br>');
+      return `<div class="centre"><b>${esc(c.name)}</b> <span class="dim">${esc(c.type || '')}${c.phone ? ', ' + esc(c.phone.replace(/^(\d{3})(\d{3})(\d+)$/, '$1 $2 $3')) : ''}</span><div class="dim">${lines}</div></div>`;
+    }).join('');
+    return `<h3>Where to train in ${esc(district)} (${by.size})</h3>${html}`;
+  }
+
+  // ------------------------------------------------------------------ university places and last year's cut-offs
+  const GRADE = { S: '(ordinary pass)', C: '(credit)', B: '(very good pass)' };
+  const zfmt = (v) => (v === null ? 'No one qualified' : v.toFixed(4));
+  function offersTable(d) {
+    const rows = d.offers.map((o) => {
+      const cs = o.cutoffs;
+      let cell;
+      if (!cs.length) cell = '<span class="dim">New course: no figure yet</span>';
+      else if (district) cell = cs.map((c) => (c.label ? `<small>${esc(STREAM_LABEL[c.label] || c.label)}</small> ` : '') + esc(zfmt(c.z[district]))).join('<br>');
+      else cell = cs.map((c) => {
+        const v = Object.values(c.z).filter((x) => x !== null);
+        return (c.label ? `<small>${esc(STREAM_LABEL[c.label] || c.label)}</small> ` : '') + (v.length ? `${Math.min(...v).toFixed(2)} to ${Math.max(...v).toFixed(2)}` : 'No one qualified');
+      }).join('<br>');
+      return `<tr><td>${esc(o.university)}<br><small class="dim">Course code ${esc(o.code)}</small></td><td class="z">${cell}</td></tr>`;
+    }).join('');
+    const merit = d.offers.some((o) => o.cutoffs.some((c) => c.meritOnly));
+    return `<h3>Where, and last year's Z-score</h3><table class="offers"><thead><tr><th>University</th><th>${district ? 'Min Z, ' + esc(district) : 'Min Z, all districts'}</th></tr></thead><tbody>${rows}</tbody></table>
+      <p class="note">${district ? '' : 'Choose your district at the bottom of the screen to see the score for your district. '}The lowest Z-score that won a place in 2024/25 (A/L 2024).${merit ? ' Selection for this course is on island-wide merit only, so the score is the same in every district.' : ''} "No one qualified" means no student from that district got a place. Scores change every year: use them as a guide to demand only.</p>`;
+  }
+  const STREAM_LABEL = { arts: 'Arts stream', commerce: 'Commerce stream', bio: 'Bio science stream', science: 'Bio or physical science', other: 'Other streams', any: 'Any subjects' };
+  const DISADVANTAGED = ['Nuwara Eliya', 'Hambantota', 'Jaffna', 'Kilinochchi', 'Mannar', 'Mullaitivu', 'Vavuniya', 'Trincomalee', 'Batticaloa', 'Ampara', 'Puttalam', 'Anuradhapura', 'Polonnaruwa', 'Badulla', 'Monaragala', 'Ratnapura'];
+  function admissionNote() {
+    return `<h3>How university places are given</h3><p class="lede">You need at least an S in all three A/L subjects in one sitting (within three attempts) and 30% in the Common General Paper.
+      Up to 40% of places go on island-wide merit, up to 55% to each district by population, and 5% to 16 educationally disadvantaged districts${district && DISADVANTAGED.includes(district) ? `, including ${esc(district)}` : ''}.
+      Most Arts courses use island-wide merit only. University study is free, and most students get Mahapola or bursary support.</p>
+      <p class="note">Source: UGC Student Handbook 2025/2026, sections 1.2 and 1.6.</p>`;
+  }
 
   // ------------------------------------------------------------------ tour (monitor mode)
   function tourStep() {

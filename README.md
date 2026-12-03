@@ -50,8 +50,9 @@ for a job, course or field.
 | UK ONS SOC 2020 coding index | 32k titles with ISCO-08 codes | OGL v3 |
 | ESCO (European Commission) | 2,938 occupations, 33k labels, descriptions | CC BY 4.0 |
 | Canada NOC 2021 V1.0 | 33k example titles | OGL Canada |
-| UGC Student Handbook 2025/2026 | 124 degree courses, universities, A/L streams | public document |
-| TVEC TVET Guide 2026 (nvq.gov.lk) | 525 courses, 8,442 offerings by district and level | public register |
+| UGC Student Handbook 2025/2026 | 121 degree courses, 255 course codes by university, A/L streams, entry rules (2.2), O/L grades (pp. 149-150), 2024/25 minimum Z-scores by district (Section 9), admission rules (1.2, 1.6) | public document |
+| TVEC TVET Guide 2026 (nvq.gov.lk) | 525 courses, 8,442 offerings at 927 centres, by district, level, length, language and entry | public register |
+| `nvq_providers_enriched.js` (a May 2026 copy of the same register) | centre phone numbers (773 centres), NCS unit titles for 157 courses | imported by `scripts/import-nvq-providers.mjs` |
 | `data/sl/gov-routes.json` | 33 public-service and professional routes, each with who can apply, age and source | checked 2026-12-03 against official notices |
 
 After normalising and removing duplicates and plurals, **118,539 unique titles** remain
@@ -77,6 +78,9 @@ node scripts/fetch-nvq.mjs        # TVEC register, one page per sector
 node scripts/fetch-esco.mjs       # ESCO API, slow (~40 min); some pages 500 and fall back to one record at a time
 node scripts/parse-ugc.mjs        # handbook -> data/ugc-courses.json
 node scripts/parse-ugc-reqs.mjs   # handbook section 2.2 -> data/ugc-reqs.json (entry rules)
+python scripts/parse-ugc-cutoffs.py  # Section 9 -> data/ugc-cutoffs.json (266 columns x 25 districts; needs PyMuPDF)
+python scripts/parse-ugc-ol.py       # pp. 149-150 -> data/ugc-ol.json (O/L grades by course code)
+node scripts/import-nvq-providers.mjs <nvq_providers_enriched.js>  # -> data/nvq-providers.json
 python scripts/build.py           # -> app/data/jobs.json + meta.json
 ```
 
@@ -93,6 +97,14 @@ python scripts/build.py           # -> app/data/jobs.json + meta.json
   removed, no current notice). Degree entry rules are quoted from the UGC Handbook 2025/26 section 2.2
   (103 of 121 courses; the rest point to the handbook), with the 16 aptitude-test courses flagged.
   Rules change with each Gazette: **recheck `gov-routes.json` before every exhibition.**
+- **Z-scores are last year's (2024/25, A/L 2024).** The degree panel shows each university's course code and the
+  lowest Z-score that won a place, for the chosen district. "No one qualified" is the handbook's NQC. Three new
+  courses (Sports Science at Kelaniya, GIS at Ruhuna, Electronic and Intelligent Systems Engineering at
+  Peradeniya) have no figure yet. Seven GWUIM courses in the cut-off table were suspended for 2025/26 and are not shown.
+- **From the provider file, only what we can stand behind is used:** centre phone numbers (matched by TVEC
+  registration number) and National Competency Standard unit titles. Left out: contact persons' names, the
+  generated course "overviews" (marketing text, not TVEC), map coordinates (geocoded guesses), and centres or
+  courses that are no longer in today's register.
 - **TVEC "Upto O/L"** is read as "studied up to O/L, no pass needed". The register supports this (it lists
   "Pass O/L" separately) but TVEC publishes no definition.
 - **Removed for a school audience:** 284 titles (sex industry, drug dealing, gambling, cannabis, fortune

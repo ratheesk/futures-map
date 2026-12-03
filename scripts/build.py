@@ -404,8 +404,10 @@ for c in ugc:  # "Engineering Technology(ET)" and "(ET)" are one course
         m['codes'] += c['codes']
         m['universities'] += [u for u in c['universities'] if u not in m['universities']]
         m['streams'] = sorted(set(m['streams']) | set(c['streams']))
+        m['offers'] += [p for p in zip(c['codes'], c['universities']) if p[0] not in {q[0] for q in m['offers']}]
     else:
         merged[k] = dict(c)
+        merged[k]['offers'] = list(zip(c['codes'], c['universities']))  # uni-code -> university, as printed
 # Entry rules quoted from handbook section 2.2 (scripts/parse-ugc-reqs.mjs)
 UGC_REQS = json.load(open(os.path.join(ROOT, 'data', 'ugc-reqs.json'), encoding='utf-8'))
 _un = lambda t: re.sub(r'[^a-z0-9]', '', re.sub(r'\(new\)', '', t.lower()))
@@ -417,6 +419,34 @@ def ugc_rules_for(name):
 APTITUDE = [r'mass media', r'performing arts', r'^architecture', r'^design$', r'fashion design', r'^music', r'^dance',
             r'art & design', r'drama', r'visual & technological', r'physical education', r'sports science', r'^visual arts',
             r'landscape architecture', r'film & television']
+# Handbook Section 9: 2024/25 minimum Z-scores per course, university and district (scripts/parse-ugc-cutoffs.py)
+# and the O/L grade table, pp. 149-150 (scripts/parse-ugc-ol.py). Joined on course name + university / uni-code.
+CUTOFFS = json.load(open(os.path.join(ROOT, 'data', 'ugc-cutoffs.json'), encoding='utf-8'))['columns']
+OLREQ = {code: r for r in json.load(open(os.path.join(ROOT, 'data', 'ugc-ol.json'), encoding='utf-8'))['rows'] for code in r['codes']}
+def _cn(s):
+    s = s.lower()
+    s = re.sub(r'\[.*?\]|\((bio science|other) stream\)', '', s)
+    s = re.sub(r'\s-\s[ab](\s|$)', ' ', s).replace('&', 'and').replace('agri business', 'agribusiness')
+    s = re.sub(r'bio\.?\s*sc\.?|biological sc\.?(ience)?', 'bio', s)
+    s = re.sub(r'phy\.?\s*sc\.?|physical sc\.?(ience)?(?=\))', 'phy', s)
+    return re.sub(r'[^a-z0-9]', '', s)
+def _uni(s):
+    s = s.lower()
+    if 'vipulananda' in s: return 'svias'
+    if 'palee' in s: return 'sripalee'
+    return re.sub(r'[^a-z0-9]', '', s)
+STREAM_TAG = {'arts stream': 'arts', 'commerce stream': 'commerce', 'bio science stream': 'bio', 'biological / physical science stream': 'science',
+              'other stream': 'other', 'any subject combination': 'any'}
+def cutoffs_for(name, uni):
+    """[{label, z{District: float|None}, meritOnly}] - several when a course is split by stream (e.g. Arts (SAB) - A / - B)."""
+    out = []
+    for col in CUTOFFS:
+        if _cn(col['course']) == _cn(name) and _uni(col['university']) == _uni(uni):
+            tag = re.search(r'\[(.*?)\]|\(((?:bio science|other) stream)\)', col['course'], re.I)
+            label = (tag.group(1) or tag.group(2)) if tag else ''
+            out.append({'label': STREAM_TAG.get(label.lower(), label), 'meritOnly': col['meritOnly'],
+                        'z': {d.title(): v for d, v in col['z'].items()}})
+    return out
 ugc_out = []
 for i, c in enumerate(merged.values()):
     low = c['name'].lower()
@@ -430,8 +460,11 @@ for i, c in enumerate(merged.values()):
     isco = [x for x in isco if x in groups]
     cid = 'u%d' % i
     rules = [{k: r.get(k) for k in ('stream', 'req', 'duration', 'intake', 'code')} for r in ugc_rules_for(c['name'])]
+    offers = [{'code': code, 'university': uni, 'cutoffs': cutoffs_for(c['name'], uni)} for code, uni in c['offers']]
+    ol = next((OLREQ[o['code']] for o in offers if o['code'] in OLREQ), None)
     ugc_out.append({'id': cid, 'name': c['name'], 'streams': c['streams'], 'universities': c['universities'], 'isco': isco,
-                    'rules': rules, 'aptitude': any(re.search(p, low) for p in APTITUDE)})
+                    'rules': rules, 'aptitude': any(re.search(p, low) for p in APTITUDE), 'offers': offers,
+                    'ol': {'grades': ol['grades'], 'sinhalaOrTamil': ol['sinhalaOrTamil']} if ol else None})
     for x in isco:
         groups[x]['ugc'].append(cid)
 
@@ -520,6 +553,19 @@ for o in off:
     e['districts'][o['district']] += 1
     e['centres'].add(o['centre'])
     e.setdefault('entry', collections.Counter())[o['entry']] += 1
+    e.setdefault('offers', []).append(o)
+# Centre phone/type and NCS unit titles from an imported provider file (scripts/import-nvq-providers.mjs).
+# Only centres and courses in TODAY's register are shown; the import only adds detail to them.
+PROV = json.load(open(os.path.join(ROOT, 'data', 'nvq-providers.json'), encoding='utf-8')) if os.path.exists(os.path.join(ROOT, 'data', 'nvq-providers.json')) else {'centres': {}, 'courseNcs': {}, 'ncs': {}}
+_pn = lambda t: re.sub(r'[^a-z0-9]', '', t.lower())
+centre_out, centre_idx = [], {}
+def centre_id(o):
+    k = o['regNo'] or o['centre']
+    if k not in centre_idx:
+        pv = PROV['centres'].get(o['regNo'], {})
+        centre_idx[k] = len(centre_out)
+        centre_out.append({'name': o['centre'], 'district': o['district'], 'type': o['providerType'] or pv.get('type'), 'phone': pv.get('phone')})
+    return centre_idx[k]
 ENTRY_PRE = ('None', 'Upto grade 8', 'Upto grade 9', 'Upto O/L')
 nvq_out = []
 for i, e in enumerate(sorted(nvq.values(), key=lambda e: e['name'].lower())):
@@ -530,7 +576,10 @@ for i, e in enumerate(sorted(nvq.values(), key=lambda e: e['name'].lower())):
     stage = 'pre' if any(ent[x] for x in ENTRY_PRE) else 'ol' if ent['Pass O/L'] else 'al' if ent['Pass A/L'] else ''
     nvq_out.append({'id': cid, 'name': e['name'], 'sector': e['sector'], 'levels': sorted(e['levels']),
                     'districts': dict(e['districts']), 'centres': len(e['centres']), 'isco': isco,
-                    'entry': {k: v for k, v in ent.items()}, 'stage': stage})
+                    'entry': {k: v for k, v in ent.items()}, 'stage': stage,
+                    # [centre, level, months, medium, mode, entry] per register row
+                    'offers': [[centre_id(o), o['level'], o['months'], o['medium'], o['mode'], o['entry']] for o in e.get('offers', [])],
+                    'units': PROV['ncs'].get(PROV['courseNcs'].get(_pn(e['name'])), {}).get('units', [])})
     for x in isco:
         groups[x]['nvq'].append(cid)
 
@@ -595,7 +644,7 @@ meta = {
     'streams': STREAMS,
     'ugc': ugc_out,
     'nvq': nvq_out,
-    'gov': gov['routes'],
+    'gov': gov['routes'], 'centres': centre_out,
     'entryLabels': gov['entryLabels'], 'govChecked': gov.get('checked'),
     'sources': [
         {'name': 'O*NET 31.0 Database', 'by': 'US Department of Labor, Employment and Training Administration', 'licence': 'CC BY 4.0', 'url': 'https://www.onetcenter.org/database.html'},
