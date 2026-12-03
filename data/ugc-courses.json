@@ -1,0 +1,1765 @@
+[
+ {
+  "name": "Medicine",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "001A",
+   "001B",
+   "001C",
+   "001D",
+   "001E",
+   "001F",
+   "001G",
+   "001H",
+   "001K",
+   "001L",
+   "001M",
+   "001U"
+  ],
+  "universities": [
+   "University of Colombo",
+   "University of Peradeniya",
+   "University of Sri Jayewardenepura",
+   "University of Kelaniya",
+   "University of Jaffna",
+   "University of Ruhuna",
+   "University of Moratuwa",
+   "Eastern University, Sri Lanka",
+   "Rajarata University of Sri Lanka",
+   "Sabaragamuwa University of Sri Lanka",
+   "Wayamba University of Sri Lanka",
+   "Uva Wellassa University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Dental Surgery",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "002B",
+   "002C"
+  ],
+  "universities": [
+   "University of Peradeniya",
+   "University of Sri Jayewardenepura"
+  ]
+ },
+ {
+  "name": "Veterinary Science",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "003B"
+  ],
+  "universities": [
+   "University of Peradeniya"
+  ]
+ },
+ {
+  "name": "Agriculture",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "004E",
+   "004H",
+   "004K",
+   "004L",
+   "004M"
+  ],
+  "universities": [
+   "University of Jaffna",
+   "Eastern University, Sri Lanka",
+   "Rajarata University of Sri Lanka",
+   "Sabaragamuwa University of Sri Lanka",
+   "Wayamba University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Food Science & Nutrition",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "005M"
+  ],
+  "universities": [
+   "Wayamba University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Biological Science",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "006A",
+   "006B",
+   "006C",
+   "006D",
+   "006E",
+   "006F",
+   "006H",
+   "006J"
+  ],
+  "universities": [
+   "University of Colombo",
+   "University of Peradeniya",
+   "University of Sri Jayewardenepura",
+   "University of Kelaniya",
+   "University of Jaffna",
+   "University of Ruhuna",
+   "Eastern University, Sri Lanka",
+   "South Eastern University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Applied Sciences (Biological Sc.)",
+  "streams": [
+   "bio",
+   "physical"
+  ],
+  "codes": [
+   "007K",
+   "007L",
+   "007R"
+  ],
+  "universities": [
+   "Rajarata University of Sri Lanka",
+   "Sabaragamuwa University of Sri Lanka",
+   "University of Vavuniya, Sri Lanka"
+  ]
+ },
+ {
+  "name": "Engineering",
+  "streams": [
+   "physical"
+  ],
+  "codes": [
+   "008B",
+   "008C",
+   "008E",
+   "008F",
+   "008G",
+   "008J"
+  ],
+  "universities": [
+   "University of Peradeniya",
+   "University of Sri Jayewardenepura",
+   "University of Jaffna",
+   "University of Ruhuna",
+   "University of Moratuwa",
+   "South Eastern University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Engineering (EM)",
+  "streams": [
+   "physical"
+  ],
+  "codes": [
+   "009G"
+  ],
+  "universities": [
+   "University of Moratuwa"
+  ]
+ },
+ {
+  "name": "Engineering (TM)",
+  "streams": [
+   "physical"
+  ],
+  "codes": [
+   "010G"
+  ],
+  "universities": [
+   "University of Moratuwa"
+  ]
+ },
+ {
+  "name": "Quantity Surveying",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "011G"
+  ],
+  "universities": [
+   "University of Moratuwa"
+  ]
+ },
+ {
+  "name": "Computer Science",
+  "streams": [
+   "physical"
+  ],
+  "codes": [
+   "012C",
+   "012D",
+   "012E",
+   "012F",
+   "012T",
+   "012W"
+  ],
+  "universities": [
+   "University of Sri Jayewardenepura",
+   "University of Kelaniya",
+   "University of Jaffna",
+   "University of Ruhuna",
+   "University of Colombo School of Computing",
+   "Trincomalee Campus, Eastern University, Sri Lanka"
+  ]
+ },
+ {
+  "name": "Physical Science",
+  "streams": [
+   "physical"
+  ],
+  "codes": [
+   "013A",
+   "013B",
+   "013C",
+   "013D",
+   "013E",
+   "013F",
+   "013H",
+   "013J"
+  ],
+  "universities": [
+   "University of Colombo",
+   "University of Peradeniya",
+   "University of Sri Jayewardenepura",
+   "University of Kelaniya",
+   "University of Jaffna",
+   "University of Ruhuna",
+   "Eastern University, Sri Lanka",
+   "South Eastern University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Surveying Science",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "014L"
+  ],
+  "universities": [
+   "Sabaragamuwa University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Applied Sciences (Physical Sc.)",
+  "streams": [
+   "bio",
+   "physical"
+  ],
+  "codes": [
+   "015K",
+   "015L",
+   "015M",
+   "015R",
+   "015W"
+  ],
+  "universities": [
+   "Rajarata University of Sri Lanka",
+   "Sabaragamuwa University of Sri Lanka",
+   "Wayamba University of Sri Lanka",
+   "University of Vavuniya, Sri Lanka",
+   "Trincomalee Campus, Eastern University, Sri Lanka"
+  ]
+ },
+ {
+  "name": "Management",
+  "streams": [
+   "commerce"
+  ],
+  "codes": [
+   "016A",
+   "016B",
+   "016C",
+   "016D",
+   "016E",
+   "016F",
+   "016H",
+   "016J",
+   "016K",
+   "016L",
+   "016M"
+  ],
+  "universities": [
+   "University of Colombo",
+   "University of Peradeniya",
+   "University of Sri Jayewardenepura",
+   "University of Kelaniya",
+   "University of Jaffna",
+   "University of Ruhuna",
+   "Eastern University, Sri Lanka",
+   "South Eastern University of Sri Lanka",
+   "Rajarata University of Sri Lanka",
+   "Sabaragamuwa University of Sri Lanka",
+   "Wayamba University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Real Estate Management and Valuation",
+  "streams": [
+   "commerce"
+  ],
+  "codes": [
+   "017C"
+  ],
+  "universities": [
+   "University of Sri Jayewardenepura"
+  ]
+ },
+ {
+  "name": "Commerce",
+  "streams": [
+   "commerce"
+  ],
+  "codes": [
+   "018C",
+   "018D",
+   "018E",
+   "018H",
+   "018J"
+  ],
+  "universities": [
+   "University of Sri Jayewardenepura",
+   "University of Kelaniya",
+   "University of Jaffna",
+   "Eastern University, Sri Lanka",
+   "South Eastern University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Arts",
+  "streams": [
+   "arts"
+  ],
+  "codes": [
+   "019A",
+   "019B",
+   "019C",
+   "019D",
+   "019E",
+   "019F",
+   "019H",
+   "019J",
+   "019K"
+  ],
+  "universities": [
+   "University of Colombo",
+   "University of Peradeniya",
+   "University of Sri Jayewardenepura",
+   "University of Kelaniya",
+   "University of Jaffna",
+   "University of Ruhuna",
+   "Eastern University, Sri Lanka",
+   "South Eastern University of Sri Lanka",
+   "Rajarata University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Arts (SP) - Mass Media",
+  "streams": [
+   "arts"
+  ],
+  "codes": [
+   "020S"
+  ],
+  "universities": [
+   "Sripalee Campus, University of Colombo"
+  ]
+ },
+ {
+  "name": "Arts (SP) - Performing Arts",
+  "streams": [
+   "arts"
+  ],
+  "codes": [
+   "041S"
+  ],
+  "universities": [
+   "Sripalee Campus, University of Colombo"
+  ]
+ },
+ {
+  "name": "Arts (SAB)",
+  "streams": [
+   "arts"
+  ],
+  "codes": [
+   "021L"
+  ],
+  "universities": [
+   "Sabaragamuwa University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Management Studies (TV)",
+  "streams": [
+   "commerce"
+  ],
+  "codes": [
+   "022W",
+   "022R"
+  ],
+  "universities": [
+   "Trincomalee Campus, Eastern University, Sri Lanka",
+   "University of Vavuniya, Sri Lanka"
+  ]
+ },
+ {
+  "name": "Architecture",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "023G"
+  ],
+  "universities": [
+   "University of Moratuwa"
+  ]
+ },
+ {
+  "name": "Design",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "024G"
+  ],
+  "universities": [
+   "University of Moratuwa"
+  ]
+ },
+ {
+  "name": "Law",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "025A",
+   "025B",
+   "025E"
+  ],
+  "universities": [
+   "University of Colombo",
+   "University of Peradeniya",
+   "University of Jaffna"
+  ]
+ },
+ {
+  "name": "Information Technology (IT)",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "026G"
+  ],
+  "universities": [
+   "University of Moratuwa"
+  ]
+ },
+ {
+  "name": "Management and Information Technology (MIT)",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "027D"
+  ],
+  "universities": [
+   "University of Kelaniya"
+  ]
+ },
+ {
+  "name": "Management and Public Policy",
+  "streams": [
+   "commerce"
+  ],
+  "codes": [
+   "028C"
+  ],
+  "universities": [
+   "University of Sri Jayewardenepura"
+  ]
+ },
+ {
+  "name": "Communication Studies",
+  "streams": [
+   "arts"
+  ],
+  "codes": [
+   "029W"
+  ],
+  "universities": [
+   "Trincomalee Campus, Eastern University, Sri Lanka"
+  ]
+ },
+ {
+  "name": "Urban Informatics and Planning",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "030G"
+  ],
+  "universities": [
+   "University of Moratuwa"
+  ]
+ },
+ {
+  "name": "Peace and Conflict Resolution",
+  "streams": [
+   "arts"
+  ],
+  "codes": [
+   "031D"
+  ],
+  "universities": [
+   "University of Kelaniya"
+  ]
+ },
+ {
+  "name": "Ayurveda Medicine and Surgery",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "032A",
+   "032P"
+  ],
+  "universities": [
+   "University of Colombo",
+   "Gampaha Wickramarachchi University of Indigenous Medicine, Sri Lanka"
+  ]
+ },
+ {
+  "name": "Unani Medicine and Surgery",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "033A"
+  ],
+  "universities": [
+   "University of Colombo"
+  ]
+ },
+ {
+  "name": "Fashion Design & Product Development",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "034G"
+  ],
+  "universities": [
+   "University of Moratuwa"
+  ]
+ },
+ {
+  "name": "Food Science & Technology",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "035B",
+   "035C",
+   "035L"
+  ],
+  "universities": [
+   "University of Peradeniya",
+   "University of Sri Jayewardenepura",
+   "Sabaragamuwa University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Siddha Medicine and Surgery",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "036E",
+   "036W"
+  ],
+  "universities": [
+   "University of Jaffna",
+   "Trincomalee Campus, Eastern University, Sri Lanka"
+  ]
+ },
+ {
+  "name": "Nursing",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "037A",
+   "037B",
+   "037C",
+   "037E",
+   "037F",
+   "037H"
+  ],
+  "universities": [
+   "University of Colombo",
+   "University of Peradeniya",
+   "University of Sri Jayewardenepura",
+   "University of Jaffna",
+   "University of Ruhuna",
+   "Eastern University, Sri Lanka"
+  ]
+ },
+ {
+  "name": "Information and Communication Technology (ICT)",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "038K",
+   "038R"
+  ],
+  "universities": [
+   "Rajarata University of Sri Lanka",
+   "University of Vavuniya, Sri Lanka"
+  ]
+ },
+ {
+  "name": "Agricultural Technology & Management",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "039B"
+  ],
+  "universities": [
+   "University of Peradeniya"
+  ]
+ },
+ {
+  "name": "Health Promotion",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "050K"
+  ],
+  "universities": [
+   "Rajarata University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Pharmacy",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "051B",
+   "051C",
+   "051E",
+   "051F"
+  ],
+  "universities": [
+   "University of Peradeniya",
+   "University of Sri Jayewardenepura",
+   "University of Jaffna",
+   "University of Ruhuna"
+  ]
+ },
+ {
+  "name": "Medical Laboratory Sciences",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "052B",
+   "052C",
+   "052E",
+   "052F"
+  ],
+  "universities": [
+   "University of Peradeniya",
+   "University of Sri Jayewardenepura",
+   "University of Jaffna",
+   "University of Ruhuna"
+  ]
+ },
+ {
+  "name": "Radiography",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "053B"
+  ],
+  "universities": [
+   "University of Peradeniya"
+  ]
+ },
+ {
+  "name": "Physiotherapy",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "054A",
+   "054B"
+  ],
+  "universities": [
+   "University of Colombo",
+   "University of Peradeniya"
+  ]
+ },
+ {
+  "name": "Environmental Conservation & Management",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "055D"
+  ],
+  "universities": [
+   "University of Kelaniya"
+  ]
+ },
+ {
+  "name": "Facilities Management",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "056G"
+  ],
+  "universities": [
+   "University of Moratuwa"
+  ]
+ },
+ {
+  "name": "Transport Management & Logistics Engineering (Tmle)",
+  "streams": [
+   "physical"
+  ],
+  "codes": [
+   "057G"
+  ],
+  "universities": [
+   "University of Moratuwa"
+  ]
+ },
+ {
+  "name": "Biochemistry & Molecular Biology",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "058A"
+  ],
+  "universities": [
+   "University of Colombo"
+  ]
+ },
+ {
+  "name": "Industrial Statistics & Mathematical Finance",
+  "streams": [
+   "physical"
+  ],
+  "codes": [
+   "059A"
+  ],
+  "universities": [
+   "University of Colombo"
+  ]
+ },
+ {
+  "name": "Statistics & Operations Research",
+  "streams": [
+   "physical"
+  ],
+  "codes": [
+   "060B"
+  ],
+  "universities": [
+   "University of Peradeniya"
+  ]
+ },
+ {
+  "name": "Fisheries & Marine Sciences",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "062F"
+  ],
+  "universities": [
+   "University of Ruhuna"
+  ]
+ },
+ {
+  "name": "Islamic Studies",
+  "streams": [
+   "arts"
+  ],
+  "codes": [
+   "063J"
+  ],
+  "universities": [
+   "South Eastern University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Science and Technology",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "064U"
+  ],
+  "universities": [
+   "Uva Wellassa University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Computer Science & Technology",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "065U"
+  ],
+  "universities": [
+   "Uva Wellassa University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Entrepreneurship and Management",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "066U"
+  ],
+  "universities": [
+   "Uva Wellassa University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Animal Production and Food Technology",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "067U"
+  ],
+  "universities": [
+   "Uva Wellassa University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Music",
+  "streams": [
+   "arts"
+  ],
+  "codes": [
+   "068C",
+   "068E",
+   "068Z"
+  ],
+  "universities": [
+   "University of Sri Jayewardenepura",
+   "University of Jaffna",
+   "University of the Visual & Performing Arts"
+  ]
+ },
+ {
+  "name": "Music Swamy Vipulananda",
+  "streams": [
+   "arts"
+  ],
+  "codes": [
+   "068Y"
+  ],
+  "universities": [
+   "Institute of Aesthetic Studies, Eastern University, Sri Lanka"
+  ]
+ },
+ {
+  "name": "Dance",
+  "streams": [
+   "arts"
+  ],
+  "codes": [
+   "069E",
+   "069Z"
+  ],
+  "universities": [
+   "University of Jaffna",
+   "University of the Visual & Performing Arts"
+  ]
+ },
+ {
+  "name": "Dance Swamy Vipulananda",
+  "streams": [
+   "arts"
+  ],
+  "codes": [
+   "069Y"
+  ],
+  "universities": [
+   "Institute of Aesthetic Studies, Eastern University, Sri Lanka"
+  ]
+ },
+ {
+  "name": "Art & Design",
+  "streams": [
+   "arts"
+  ],
+  "codes": [
+   "070E"
+  ],
+  "universities": [
+   "University of Jaffna"
+  ]
+ },
+ {
+  "name": "Drama & Theatre Swamy Vipulananda",
+  "streams": [
+   "arts"
+  ],
+  "codes": [
+   "071Y"
+  ],
+  "universities": [
+   "Institute of Aesthetic Studies, Eastern University, Sri Lanka"
+  ]
+ },
+ {
+  "name": "Drama & Theatre",
+  "streams": [
+   "arts"
+  ],
+  "codes": [
+   "071Z"
+  ],
+  "universities": [
+   "University of the Visual & Performing Arts"
+  ]
+ },
+ {
+  "name": "Visual & Technological Arts Swamy Vipulananda",
+  "streams": [
+   "arts"
+  ],
+  "codes": [
+   "072Y"
+  ],
+  "universities": [
+   "Institute of Aesthetic Studies, Eastern University, Sri Lanka"
+  ]
+ },
+ {
+  "name": "Export Agriculture",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "073U"
+  ],
+  "universities": [
+   "Uva Wellassa University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Industrial Information Technology",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "075U"
+  ],
+  "universities": [
+   "Uva Wellassa University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Mineral Resources and Technology",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "076U"
+  ],
+  "universities": [
+   "Uva Wellassa University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Business Information Systems (Honours) (BIS)",
+  "streams": [
+   "commerce"
+  ],
+  "codes": [
+   "077C"
+  ],
+  "universities": [
+   "University of Sri Jayewardenepura"
+  ]
+ },
+ {
+  "name": "Management and Information Technology (Seusl)",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "079J"
+  ],
+  "universities": [
+   "South Eastern University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Physical Education",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "081E",
+   "081L"
+  ],
+  "universities": [
+   "University of Jaffna",
+   "Sabaragamuwa University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Sports Science & Management",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "082C",
+   "082L"
+  ],
+  "universities": [
+   "University of Sri Jayewardenepura",
+   "Sabaragamuwa University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Speech and Hearing Sciences",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "083D"
+  ],
+  "universities": [
+   "University of Kelaniya"
+  ]
+ },
+ {
+  "name": "Arabic Language",
+  "streams": [
+   "arts"
+  ],
+  "codes": [
+   "084J"
+  ],
+  "universities": [
+   "South Eastern University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Visual Arts",
+  "streams": [
+   "arts"
+  ],
+  "codes": [
+   "085Z"
+  ],
+  "universities": [
+   "University of the Visual & Performing Arts"
+  ]
+ },
+ {
+  "name": "Animal Science & Fisheries",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "086B"
+  ],
+  "universities": [
+   "University of Peradeniya"
+  ]
+ },
+ {
+  "name": "Food Production & Technology Management",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "087M"
+  ],
+  "universities": [
+   "Wayamba University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Aquatic Resources Technology",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "088U"
+  ],
+  "universities": [
+   "Uva Wellassa University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Hospitality, Tourism and Events Management",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "090U"
+  ],
+  "universities": [
+   "Uva Wellassa University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Information Technology & Management",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "091G"
+  ],
+  "universities": [
+   "University of Moratuwa"
+  ]
+ },
+ {
+  "name": "Tourism & Hospitality Management",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "092K",
+   "092L"
+  ],
+  "universities": [
+   "Rajarata University of Sri Lanka",
+   "Sabaragamuwa University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Agricultural Resource Management and Technology",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "093F"
+  ],
+  "universities": [
+   "University of Ruhuna"
+  ]
+ },
+ {
+  "name": "Agribusiness Management",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "094F"
+  ],
+  "universities": [
+   "University of Ruhuna"
+  ]
+ },
+ {
+  "name": "Green Technology",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "095F"
+  ],
+  "universities": [
+   "University of Ruhuna"
+  ]
+ },
+ {
+  "name": "Information Systems",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "096C",
+   "096L",
+   "096T"
+  ],
+  "universities": [
+   "University of Sri Jayewardenepura",
+   "Sabaragamuwa University of Sri Lanka",
+   "University of Colombo School of Computing"
+  ]
+ },
+ {
+  "name": "Landscape Architecture",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "097G"
+  ],
+  "universities": [
+   "University of Moratuwa"
+  ]
+ },
+ {
+  "name": "Translation Studies",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "098D",
+   "098E",
+   "098H",
+   "098L"
+  ],
+  "universities": [
+   "University of Kelaniya",
+   "University of Jaffna",
+   "Eastern University, Sri Lanka",
+   "Sabaragamuwa University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Software Engineering",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "099C",
+   "099D",
+   "099L"
+  ],
+  "universities": [
+   "University of Sri Jayewardenepura",
+   "University of Kelaniya",
+   "Sabaragamuwa University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Film & Television Studies",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "100D"
+  ],
+  "universities": [
+   "University of Kelaniya"
+  ]
+ },
+ {
+  "name": "Project Management",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "101R"
+  ],
+  "universities": [
+   "University of Vavuniya, Sri Lanka"
+  ]
+ },
+ {
+  "name": "Engineering Technology (ET)",
+  "streams": [
+   "etech"
+  ],
+  "codes": [
+   "102A",
+   "102D",
+   "102E",
+   "102F",
+   "102K",
+   "102L",
+   "102M",
+   "102U"
+  ],
+  "universities": [
+   "University of Colombo",
+   "University of Kelaniya",
+   "University of Jaffna",
+   "University of Ruhuna",
+   "Rajarata University of Sri Lanka",
+   "Sabaragamuwa University of Sri Lanka",
+   "Wayamba University of Sri Lanka",
+   "Uva Wellassa University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Engineering Technology (ET)",
+  "streams": [
+   "etech"
+  ],
+  "codes": [
+   "102C"
+  ],
+  "universities": [
+   "University of Sri Jayewardenepura"
+  ]
+ },
+ {
+  "name": "Biosystems Technology (BST)",
+  "streams": [
+   "biotech"
+  ],
+  "codes": [
+   "103A",
+   "103C",
+   "103D",
+   "103E",
+   "103F",
+   "103H",
+   "103J",
+   "103K",
+   "103L",
+   "103M",
+   "103U"
+  ],
+  "universities": [
+   "University of Colombo",
+   "University of Sri Jayewardenepura",
+   "University of Kelaniya",
+   "University of Jaffna",
+   "University of Ruhuna",
+   "Eastern University, Sri Lanka",
+   "South Eastern University of Sri Lanka",
+   "Rajarata University of Sri Lanka",
+   "Sabaragamuwa University of Sri Lanka",
+   "Wayamba University of Sri Lanka",
+   "Uva Wellassa University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Information Communication Technology",
+  "streams": [
+   "etech",
+   "biotech"
+  ],
+  "codes": [
+   "104A",
+   "104C",
+   "104D",
+   "104F",
+   "104H",
+   "104J",
+   "104K",
+   "104R",
+   "104U"
+  ],
+  "universities": [
+   "University of Colombo",
+   "University of Sri Jayewardenepura",
+   "University of Kelaniya",
+   "University of Ruhuna",
+   "Eastern University, Sri Lanka",
+   "South Eastern University of Sri Lanka",
+   "Rajarata University of Sri Lanka",
+   "University of Vavuniya, Sri Lanka",
+   "Uva Wellassa University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Teaching English As A Second Language (TESL)",
+  "streams": [
+   "arts"
+  ],
+  "codes": [
+   "105C",
+   "105D",
+   "105L"
+  ],
+  "universities": [
+   "University of Sri Jayewardenepura",
+   "University of Kelaniya",
+   "Sabaragamuwa University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Marine and Freshwater Sciences",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "106F"
+  ],
+  "universities": [
+   "University of Ruhuna"
+  ]
+ },
+ {
+  "name": "Food Business Management",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "107L"
+  ],
+  "universities": [
+   "Sabaragamuwa University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Physical Science -ICT",
+  "streams": [
+   "physical"
+  ],
+  "codes": [
+   "108C",
+   "108D"
+  ],
+  "universities": [
+   "University of Sri Jayewardenepura",
+   "University of Kelaniya"
+  ]
+ },
+ {
+  "name": "Business Science",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "109G"
+  ],
+  "universities": [
+   "University of Moratuwa"
+  ]
+ },
+ {
+  "name": "Financial Engineering",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "110D"
+  ],
+  "universities": [
+   "University of Kelaniya"
+  ]
+ },
+ {
+  "name": "Geographical Information Science",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "111B"
+  ],
+  "universities": [
+   "University of Peradeniya"
+  ]
+ },
+ {
+  "name": "Social Work",
+  "streams": [
+   "arts"
+  ],
+  "codes": [
+   "112B",
+   "112C"
+  ],
+  "universities": [
+   "University of Peradeniya",
+   "University of Sri Jayewardenepura"
+  ]
+ },
+ {
+  "name": "Financial Mathematics and Industrial Statistics",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "113F"
+  ],
+  "universities": [
+   "University of Ruhuna"
+  ]
+ },
+ {
+  "name": "Human Resource Development",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "114U"
+  ],
+  "universities": [
+   "Uva Wellassa University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Occupational Therapy",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "115D"
+  ],
+  "universities": [
+   "University of Kelaniya"
+  ]
+ },
+ {
+  "name": "Optometry",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "116C"
+  ],
+  "universities": [
+   "University of Sri Jayewardenepura"
+  ]
+ },
+ {
+  "name": "Artificial Intelligence",
+  "streams": [
+   "physical"
+  ],
+  "codes": [
+   "117G"
+  ],
+  "universities": [
+   "University of Moratuwa"
+  ]
+ },
+ {
+  "name": "Applied Chemistry",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "118D"
+  ],
+  "universities": [
+   "University of Kelaniya"
+  ]
+ },
+ {
+  "name": "Electronics and Computer Science",
+  "streams": [
+   "physical"
+  ],
+  "codes": [
+   "119D"
+  ],
+  "universities": [
+   "University of Kelaniya"
+  ]
+ },
+ {
+  "name": "Accounting Information Systems",
+  "streams": [
+   "commerce"
+  ],
+  "codes": [
+   "127D"
+  ],
+  "universities": [
+   "University of Kelaniya"
+  ]
+ },
+ {
+  "name": "Arts-Information Technology",
+  "streams": [
+   "arts"
+  ],
+  "codes": [
+   "128C"
+  ],
+  "universities": [
+   "University of Sri Jayewardenepura"
+  ]
+ },
+ {
+  "name": "Aquatic Bioresources",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "129C"
+  ],
+  "universities": [
+   "University of Sri Jayewardenepura"
+  ]
+ },
+ {
+  "name": "Urban Bio Resources",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "130C"
+  ],
+  "universities": [
+   "University of Sri Jayewardenepura"
+  ]
+ },
+ {
+  "name": "Financial Economics",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "131C"
+  ],
+  "universities": [
+   "University of Sri Jayewardenepura"
+  ]
+ },
+ {
+  "name": "English Language & Applied Linguistics",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "132U"
+  ],
+  "universities": [
+   "Uva Wellassa University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Banking and Insurance",
+  "streams": [
+   "commerce"
+  ],
+  "codes": [
+   "133R"
+  ],
+  "universities": [
+   "University of Vavuniya, Sri Lanka"
+  ]
+ },
+ {
+  "name": "Creative Music Technology and Production",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "134C"
+  ],
+  "universities": [
+   "University of Sri Jayewardenepura"
+  ]
+ },
+ {
+  "name": "Plantation Management and Technology",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "135U"
+  ],
+  "universities": [
+   "Uva Wellassa University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Data Science",
+  "streams": [
+   "physical"
+  ],
+  "codes": [
+   "136L"
+  ],
+  "universities": [
+   "Sabaragamuwa University of Sri Lanka"
+  ]
+ },
+ {
+  "name": "Primary Education",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "137A"
+  ],
+  "universities": [
+   "University of Colombo"
+  ]
+ },
+ {
+  "name": "Medical Imaging Technology",
+  "streams": [
+   "bio"
+  ],
+  "codes": [
+   "138A"
+  ],
+  "universities": [
+   "University of Colombo"
+  ]
+ },
+ {
+  "name": "Polymer Science and Industrial Management",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "139C"
+  ],
+  "universities": [
+   "University of Sri Jayewardenepura"
+  ]
+ },
+ {
+  "name": "Sports Science",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "141D"
+  ],
+  "universities": [
+   "University of Kelaniya"
+  ]
+ },
+ {
+  "name": "Geographical Information Systems",
+  "streams": [
+   "any"
+  ],
+  "codes": [
+   "142F"
+  ],
+  "universities": [
+   "University of Ruhuna"
+  ]
+ },
+ {
+  "name": "Electronic and Intelligent Systems Engineering",
+  "streams": [
+   "physical"
+  ],
+  "codes": [
+   "143B"
+  ],
+  "universities": [
+   "University of Peradeniya"
+  ]
+ }
+]

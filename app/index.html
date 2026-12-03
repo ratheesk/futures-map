@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Futures Map: every route from school to work in Sri Lanka</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="vendor/d3.min.js"></script>
+</head>
+<body>
+<canvas id="graph"></canvas>
+
+<header class="bar">
+  <div class="title">
+    <h1>Futures Map</h1>
+    <p>Every route from school to work, from Sri Lanka to the world</p>
+  </div>
+  <div class="stats" id="stats"></div>
+  <div class="search">
+    <input id="q" type="search" placeholder="Search a job, course or field" autocomplete="off" spellcheck="false">
+    <div id="results" class="results"></div>
+  </div>
+</header>
+
+<aside id="panel" class="panel" hidden>
+  <button class="close" id="closePanel" aria-label="Close">×</button>
+  <div id="panelBody"></div>
+</aside>
+
+<footer class="dock">
+  <div class="legend" id="legend"></div>
+  <div class="controls">
+    <label>District
+      <select id="district"></select>
+    </label>
+    <button id="tour" class="btn" aria-pressed="true">Pause tour</button>
+    <button id="reset" class="btn">Reset view</button>
+    <button id="info" class="btn ghost">Sources</button>
+  </div>
+</footer>
+
+<div id="ticker" class="ticker"></div>
+<dialog id="about"></dialog>
+<div id="loading" class="loading"><div class="pulse"></div><span>Building the map</span></div>
+<script src="app.js"></script>
+</body>
+</html>
