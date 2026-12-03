@@ -96,3 +96,5 @@ dialog a { color: #c4b5fd; }
   .panel { left: 12px; right: 12px; width: auto; top: auto; height: 55vh; bottom: 70px; }
   .ticker { display: none; }
 }
+.panel .rule { font-size: 13px; background: rgba(255,255,255,.03); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; margin: 6px 0; }
+.panel .warn { color: #fbbf24; font-size: 13px; border: 1px solid rgba(251,191,36,.35); background: rgba(251,191,36,.08); border-radius: 8px; padding: 8px 12px; margin-top: 12px; }

@@ -17,9 +17,9 @@
   // Three starting points: what you can do with the schooling you have.
   const STAGES = [['st:pre', 'Without O/L', 'pre'], ['st:ol', 'After O/L', 'ol'], ['st:al', 'After A/L', 'al']];
   const GOV_LEVELS = [ // [id, label, entries, stage it hangs from]
-    ['g-ol', 'Public service after O/L', ['ol', 'ol-or-al'], 'st:ol'],
-    ['g-nvq', 'After NVQ Level 5', ['nvq5', 'nvq5-or-ndt', 'diploma-or-degree'], 'st:ol'],
-    ['g-al', 'Public service and professions after A/L', ['al', 'al-science', 'al-or-foundation'], 'st:al'],
+    ['g-ol', 'Public service after O/L', ['ol'], 'st:ol'],
+    ['g-nvq', 'After NVQ Level 5', ['nvq5'], 'st:ol'],
+    ['g-al', 'Public service and professions after A/L', ['al', 'al-science', 'al-or-foundation', 'al-diploma'], 'st:al'],
     ['g-deg', 'After a degree', ['degree', 'degree-or-ncoe', 'degree-or-professional', 'degree-plus-service'], 'st:al'],
   ];
   const ENTRY_LABEL = { 'None': 'no qualification', 'Upto grade 8': 'up to grade 8', 'Upto grade 9': 'up to grade 9', 'Upto O/L': 'studied up to O/L (no pass needed)', 'Pass O/L': 'O/L pass', 'Pass A/L': 'A/L pass', 'Other': 'other', 'Not Found': 'not stated' };
@@ -65,7 +65,7 @@
     for (const [id, label] of STAGES) { add(id, 'stage', label); link('root', id); }
     // After O/L: choose an A/L stream, which leads to degrees
     for (const id of STREAM_ORDER) { const s = M.streams.find((x) => x.id === id); add('s:' + id, 'stream', 'A/L ' + s.name, { data: s }); link('st:ol', 's:' + id); }
-    add('any', 'any', 'Open to any A/L stream');
+    add('any', 'any', 'Open to several A/L streams');
     STREAM_ORDER.forEach((id) => link('s:' + id, 'any'));
     for (const c of M.ugc) {
       add(c.id, 'course', c.name, { data: c });
@@ -322,7 +322,7 @@
       if (J.desc[sampleTi] >= 0) h += `<h3>${esc(J.titles[sampleTi])}</h3><p class="lede">${esc(J.descs[J.desc[sampleTi]])}</p>`;
       else if (focusTitle != null) h += `<h3>${esc(J.titles[sampleTi])}</h3>`;
       h += `<h3>Routes from Sri Lanka</h3>`;
-      if (uni.length) h += `<div class="route"><div class="step">A/L <b>${esc(streams.map((s) => (s === 'any' ? 'any stream' : streamName(s))).join(', '))}</b>, then a degree</div><div class="chips">${uni.map((c) => chip(c.id, c.label)).join('')}</div></div>`;
+      if (uni.length) h += `<div class="route"><div class="step">A/L <b>${esc(streams.map((s) => (s === 'any' ? 'several streams' : streamName(s))).join(', '))}</b>, then a degree</div><div class="chips">${uni.map((c) => chip(c.id, c.label)).join('')}</div></div>`;
       if (work) h += `<div class="route"><div class="step"><b>No O/L needed:</b> start work and learn on the job</div></div>`;
       for (const [st, txt] of [['pre', 'An <b>NVQ course</b> with no O/L pass needed'], ['ol', 'After an O/L pass, an <b>NVQ course</b>'], ['al', 'After A/L, an <b>NVQ course</b>']]) {
         const vs = voc.filter((c) => (c.data.stage || 'ol') === st);
@@ -336,10 +336,22 @@
       const gs = groupsOf(d.isco);
       h += kindLine('State university degree', COL.course) + `<h2>${esc(d.name)}</h2>`;
       h += `<div class="metrics">${metric(d.universities.length, 'universities')}${metric(fmt(sumTitles(gs)), 'job titles it leads to')}</div>`;
-      h += `<h3>A/L stream</h3><div class="chips">${d.streams.map((s) => chip(s === 'any' ? 'any' : 's:' + s, s === 'any' ? 'Any stream' : streamName(s))).join('')}</div>`;
+      h += `<h3>A/L stream</h3><div class="chips">${d.streams.map((s) => chip(s === 'any' ? 'any' : 's:' + s, s === 'any' ? 'Several streams (subject rules below)' : streamName(s))).join('')}</div>`;
       h += `<h3>Offered at</h3><p class="lede">${d.universities.map(esc).join('<br>')}</p>`;
       h += `<h3>Leads to</h3><div class="chips">${gs.map((g) => chip(g.id, g.label)).join('')}</div>`;
-      h += `<p class="note">Source: UGC Student Handbook 2025/2026. Entry also depends on A/L subjects and Z-score.</p>`;
+      h += `<h3>Entry rules</h3>`;
+      if (d.rules.length) {
+        const seen = new Set();
+        for (const r of d.rules) {
+          if (!r.req || seen.has(r.req)) continue; seen.add(r.req);
+          const t = r.req.length > 520 ? r.req.slice(0, 500).replace(/\s\S*$/, '') + '… (continues in the handbook)' : r.req;
+          h += `<p class="lede rule">${esc(t)}</p>`;
+        }
+        const r0 = d.rules.find((r) => r.duration || r.intake);
+        if (r0) h += `<p class="lede">${r0.duration ? 'Duration: ' + esc(r0.duration.replace(/^0/, '')) + '. ' : ''}${r0.intake ? 'Places this year: ' + fmt(r0.intake) + '.' : ''}</p>`;
+      } else h += `<p class="lede">See section 2.2 of the UGC Student Handbook 2025/2026 for the subject rules of this course.</p>`;
+      if (d.aptitude) h += `<p class="lede"><b>You must also pass a practical or aptitude test</b> held by the university.</p>`;
+      h += `<p class="note">Quoted from the UGC Student Handbook 2025/2026. Selection also depends on your Z-score and district. Check the handbook for your year.</p>`;
     } else if (n.type === 'nvq') {
       const gs = groupsOf(d.isco);
       const ds = Object.entries(d.districts).sort((a, b) => b[1] - a[1]);
@@ -352,9 +364,12 @@
     } else if (n.type === 'gov') {
       const gs = groupsOf(d.isco);
       h += kindLine('Public service or profession', COL.gov) + `<h2>${esc(d.name)}</h2><p class="lede">${esc(d.what)}</p>`;
-      h += `<h3>When you can apply</h3><p class="lede">${esc(M.entryLabels[d.entry] || d.entry)}</p>`;
+      if (d.status !== 'checked') h += `<p class="warn">Not yet confirmed from a current official notice. Check before you rely on it.</p>`;
+      h += `<h3>When</h3><p class="lede">${esc(M.entryLabels[d.entry] || d.entry)}</p>`;
+      h += `<h3>Who can apply</h3><p class="lede rule">${esc(d.apply)}</p>`;
+      if (d.age) h += `<p class="lede">Age: ${esc(d.age)}</p>`;
       h += `<h3>Leads to</h3><div class="chips">${gs.map((g) => chip(g.id, g.label)).join('')}</div>`;
-      h += `<p class="note">A general guide only. Subjects, grades, age limits and dates change with every Gazette notice: check the current one.</p>`;
+      h += `<p class="note">Source: ${d.sources.map(esc).join('; ')}. Checked ${esc(M.govChecked || '')}. Rules change with every Gazette notice: check the current one before you apply.</p>`;
     } else if (n.type === 'world') {
       const gs = parents.get(n.id).map((id) => N.get(id)).sort((a, b) => b.data.count - a.data.count);
       h += kindLine('Field of work', '#f1f5f9') + `<h2>${esc(n.label)}</h2>`;
@@ -369,7 +384,7 @@
       const label = { root: 'Start here', stage: 'Starting point', stream: 'A/L stream', any: 'A/L', sector: 'NVQ sector', govlevel: 'Public service and professions', work: 'Starting point' }[n.type];
       h += kindLine(label, colorOf(n)) + `<h2>${esc(n.label)}</h2>`;
       h += `<div class="metrics">${metric(ks.length, n.type === 'root' ? 'pathways' : 'options')}${metric(gs.length, 'job families')}${metric(fmt(sumTitles(gs)), 'job titles')}</div>`;
-      if (n.type === 'stream') h += `<p class="note">Plus the ${kids.get('any').length} degree courses open to any A/L stream.</p>`;
+      if (n.type === 'stream') h += `<p class="note">Plus the ${kids.get('any').length} degree courses open to students from several streams (each has its own subject rules).</p>`;
       if (n.id === 'st:pre') h += `<p class="note">NVQ courses whose entry is "up to grade 8", "up to grade 9" or "studied up to O/L": an O/L pass is not required. Source: TVEC register.</p>`;
       if (n.type === 'work') h += `<p class="note">Elementary jobs (ISCO skill level 1) need primary schooling and are learned on the job. Many lead on to NVQ courses later.</p>`;
       h += `<h3>${n.type === 'root' ? 'Where you can start' : 'Options'}</h3><div class="chips">${ks.map((x) => chip(x.id, x.label)).join('')}</div>`;
@@ -407,7 +422,7 @@
     const routes = routesOf(n).map((id) => N.get(id));
     const c = routes.find((r) => r.type === 'course'), v = routes.find((r) => r.type === 'nvq'), g = routes.find((r) => r.type === 'gov');
     const via = [];
-    if (c) via.push(`A/L <b>${esc(c.data.streams.map((s) => (s === 'any' ? 'any stream' : streamName(s))).slice(0, 2).join(' or '))}</b>, then <b>${esc(c.label)}</b>`);
+    if (c) via.push(`A/L <b>${esc(c.data.streams.map((s) => (s === 'any' ? 'several streams' : streamName(s))).slice(0, 2).join(' or '))}</b>, then <b>${esc(c.label)}</b>`);
     const vp = routes.find((r) => r.type === 'nvq' && r.data.stage === 'pre');
     if (routes.some((r) => r.type === 'work')) via.unshift('<b>no O/L needed</b>, learn on the job');
     if (vp) via.push(`NVQ <b>${esc(vp.label)}</b> (no O/L pass needed)`);

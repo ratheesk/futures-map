@@ -210,6 +210,12 @@ def soc_fallback(soc6):
     return None
 
 # ---------------------------------------------------------------- merge all titles
+# Shown to school students at an exhibition: leave out the sex industry, drug dealing, gambling,
+# cannabis (illegal in Sri Lanka) and fortune telling. Industrial titles ("asbestos stripper") stay.
+NOT_FOR_SCHOOLS = re.compile(
+    r"\b(sex worker|pimp|gigolo|escort agency|erotic|nude|striptease|strip club|exotic dancer|lap danc\w*|"
+    r"massage parlou?r|brothel|madam|drug dealer|bookie|bookmaker\w*|bet taker|betting|gambl\w*|casino|croupier|baccarat|blackjack|"
+    r"poker|roulette|slot machine|wheel of fortune|cannabis|marijuana|budtender|psychic|fortune teller|medium|clairvoyant|astrolog\w*|tarot)\b", re.I)
 titles = {}  # norm -> [display, isco, source]
 def add(t, isco, src):
     t = str(t).split(chr(92))[0]  # Census qualifiers after a backslash: "Swamper<bs> any not listed" -> "Swamper"
@@ -217,6 +223,8 @@ def add(t, isco, src):
     if not t or len(t) < 3 or len(t) > 70:
         return
     if re.search(r'\b(n\.?e\.?c|nec|exc\.?|except|see also)\b', t, re.I):
+        return
+    if NOT_FOR_SCHOOLS.search(t):
         return
     k = norm(t)
     if not k or k in titles:
@@ -385,6 +393,10 @@ UGC_ISCO = [
 ]
 ugc = json.load(open(os.path.join(ROOT, 'data', 'ugc-courses.json'), encoding='utf-8'))
 merged = {}
+for c in ugc:  # the uni-code table splits the institute name into the course name
+    if c['name'].endswith(' Swamy Vipulananda'):
+        c['name'] = c['name'][:-len(' Swamy Vipulananda')]
+        c['universities'] = ['Swamy Vipulananda Institute of Aesthetic Studies, Eastern University, Sri Lanka' if 'Aesthetic' in u else u for u in c['universities']]
 for c in ugc:  # "Engineering Technology(ET)" and "(ET)" are one course
     k = norm(c['name'])
     if k in merged:
@@ -394,6 +406,17 @@ for c in ugc:  # "Engineering Technology(ET)" and "(ET)" are one course
         m['streams'] = sorted(set(m['streams']) | set(c['streams']))
     else:
         merged[k] = dict(c)
+# Entry rules quoted from handbook section 2.2 (scripts/parse-ugc-reqs.mjs)
+UGC_REQS = json.load(open(os.path.join(ROOT, 'data', 'ugc-reqs.json'), encoding='utf-8'))
+_un = lambda t: re.sub(r'[^a-z0-9]', '', re.sub(r'\(new\)', '', t.lower()))
+def ugc_rules_for(name):
+    n = _un(name)
+    hit = [r for r in UGC_REQS if _un(r['name']) == n]
+    return hit or [r for r in UGC_REQS if len(n) > 12 and _un(r['name']).startswith(n)]
+# Handbook p.151, "Requirement to pass the practical/ aptitude test"
+APTITUDE = [r'mass media', r'performing arts', r'^architecture', r'^design$', r'fashion design', r'^music', r'^dance',
+            r'art & design', r'drama', r'visual & technological', r'physical education', r'sports science', r'^visual arts',
+            r'landscape architecture', r'film & television']
 ugc_out = []
 for i, c in enumerate(merged.values()):
     low = c['name'].lower()
@@ -406,7 +429,9 @@ for i, c in enumerate(merged.values()):
         isco = link_isco(c['name'])
     isco = [x for x in isco if x in groups]
     cid = 'u%d' % i
-    ugc_out.append({'id': cid, 'name': c['name'], 'streams': c['streams'], 'universities': c['universities'], 'isco': isco})
+    rules = [{k: r.get(k) for k in ('stream', 'req', 'duration', 'intake', 'code')} for r in ugc_rules_for(c['name'])]
+    ugc_out.append({'id': cid, 'name': c['name'], 'streams': c['streams'], 'universities': c['universities'], 'isco': isco,
+                    'rules': rules, 'aptitude': any(re.search(p, low) for p in APTITUDE)})
     for x in isco:
         groups[x]['ugc'].append(cid)
 
@@ -571,7 +596,7 @@ meta = {
     'ugc': ugc_out,
     'nvq': nvq_out,
     'gov': gov['routes'],
-    'entryLabels': gov['entryLabels'],
+    'entryLabels': gov['entryLabels'], 'govChecked': gov.get('checked'),
     'sources': [
         {'name': 'O*NET 31.0 Database', 'by': 'US Department of Labor, Employment and Training Administration', 'licence': 'CC BY 4.0', 'url': 'https://www.onetcenter.org/database.html'},
         {'name': '2022 Census Alphabetical Index of Occupations', 'by': 'US Census Bureau', 'licence': 'Public domain', 'url': 'https://www.census.gov/topics/employment/industry-occupation/guidance/indexes.html'},

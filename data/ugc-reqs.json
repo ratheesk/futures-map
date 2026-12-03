@@ -1,0 +1,884 @@
+[
+ {
+  "stream": "arts",
+  "name": "Arts",
+  "code": "019",
+  "intake": 6983,
+  "req": "Students should have obtained passes in three subjects at the G.C.E. (Advanced Level) Examination from the following baskets. Basket 01- Social Sciences/ Applied Social Studies: 1. Economics 2. Geography 3. History 4. Home Economics 5. Agricultural Science/ Mathematics/ Combined Mathematics 6. Communication & Media Studies 7. Information & Communication Technology 8. Accounting/ Business Statistics 9. Political Science 10. Logic & Scientific Method 11. One subject from Technological Subjects : Civil Technology, Electrical, Electronic and Information Technology Agro Technology, Mechanical Technology, Food Technology, Bio-Resource Technology, Guidance for selection of subjects from basket 01:"
+ },
+ {
+  "stream": "arts",
+  "name": "Course of Study in Social Work offered by the University of Peradeniya and the",
+  "code": "112",
+  "intake": 101,
+  "req": "In order to be eligible for this course of study, candidates should have obtained at least Ordinary Passes (S) in any three subjects of the Arts Stream at the G.C.E. (Advanced Level) Examination, selected according to the conditions specified in the Section 2.2.1.1 of this handbook. Duration of the degree programme is 04 years. The medium of instructions is English. 2.2.1.3Course of Study in Arts - Information Technology offered by the University of Sri Jayewardenepura (Course Code - 128) (Proposed Intake - 50) Name of the degree programme is Bachelor of Arts Honours in Information Technology [BAHons (IT)]. In order to be eligible for this course of study, candidates should have obtained at least Ordinary Passes (S) in any three subjects of the Arts Stream at the G.C.E. (Advanced Level) Examination, selected according to the conditions specified in the Section 2.2.1.1 of this handbook. In addition candidates should have obtained a Credit Pass (C) in Mathematics at the G.C.E. (Ordinary Level) Examination. Candidates are required to submit the duly certified copy of the original G.C.E. (Ordinary Level) Examination certificate confirming the above grades along with the application for university admission. Failure to submit it will result in rejection of the application for the course of study in Arts - Information Technology. Duration of the degree programme is 04 years. The medium of instructions is English. Candidates who have offered subjects in the Arts Stream at the G.C.E. (Advanced Level) Examination could also seek admission to the following courses of study offered by different universities, provided that they have fulfilled the entry requirements for those courses of study."
+ },
+ {
+  "stream": "commerce",
+  "name": "Management",
+  "code": "016",
+  "intake": 5474,
+  "req": "To obtain admission to the above mentioned courses of study, a student should have obtained at least three 'S' grades for one of the following combinations of subjects at the G.C.E. (Advanced Level) Examination; Business Studies, Economics, Accounting or At least two subjects given above and the third subject from the subjects given below; Agricultural Science, Geography, Business Statistics, German, Combined Mathematics or Mathematics, History, Political Science, English, Logic & Scientific Method, French Information & Communication Technology, To enter into some degree programmes such as Accountancy, Auditing & Forensic Accounting and Finance in a university, students should have offered Accounting as a subject at the G.C.E. (Advanced Level) Examination. Durations of the degree programmes are 04 years. Names of the universities and the degree programmes available at those universities: University of Colombo, Bachelor of Business Administration Honours Bachelor of Business Administration Honours in Finance",
+  "shared": true
+ },
+ {
+  "stream": "commerce",
+  "name": "Management and Public Policy",
+  "code": "028",
+  "intake": 100,
+  "req": "To obtain admission to the above mentioned courses of study, a student should have obtained at least three 'S' grades for one of the following combinations of subjects at the G.C.E. (Advanced Level) Examination; Business Studies, Economics, Accounting or At least two subjects given above and the third subject from the subjects given below; Agricultural Science, Geography, Business Statistics, German, Combined Mathematics or Mathematics, History, Political Science, English, Logic & Scientific Method, French Information & Communication Technology, To enter into some degree programmes such as Accountancy, Auditing & Forensic Accounting and Finance in a university, students should have offered Accounting as a subject at the G.C.E. (Advanced Level) Examination. Durations of the degree programmes are 04 years. Names of the universities and the degree programmes available at those universities: University of Colombo, Bachelor of Business Administration Honours Bachelor of Business Administration Honours in Finance",
+  "shared": true
+ },
+ {
+  "stream": "commerce",
+  "name": "Real Estate Management and Valuation",
+  "code": "017",
+  "intake": 70,
+  "req": "To obtain admission to the above mentioned courses of study, a student should have obtained at least three 'S' grades for one of the following combinations of subjects at the G.C.E. (Advanced Level) Examination; Business Studies, Economics, Accounting or At least two subjects given above and the third subject from the subjects given below; Agricultural Science, Geography, Business Statistics, German, Combined Mathematics or Mathematics, History, Political Science, English, Logic & Scientific Method, French Information & Communication Technology, To enter into some degree programmes such as Accountancy, Auditing & Forensic Accounting and Finance in a university, students should have offered Accounting as a subject at the G.C.E. (Advanced Level) Examination. Durations of the degree programmes are 04 years. Names of the universities and the degree programmes available at those universities: University of Colombo, Bachelor of Business Administration Honours Bachelor of Business Administration Honours in Finance",
+  "shared": true
+ },
+ {
+  "stream": "commerce",
+  "name": "Commerce",
+  "code": "018",
+  "intake": 884,
+  "req": "To obtain admission to the above mentioned courses of study, a student should have obtained at least three 'S' grades for one of the following combinations of subjects at the G.C.E. (Advanced Level) Examination; Business Studies, Economics, Accounting or At least two subjects given above and the third subject from the subjects given below; Agricultural Science, Geography, Business Statistics, German, Combined Mathematics or Mathematics, History, Political Science, English, Logic & Scientific Method, French Information & Communication Technology, To enter into some degree programmes such as Accountancy, Auditing & Forensic Accounting and Finance in a university, students should have offered Accounting as a subject at the G.C.E. (Advanced Level) Examination. Durations of the degree programmes are 04 years. Names of the universities and the degree programmes available at those universities: University of Colombo, Bachelor of Business Administration Honours Bachelor of Business Administration Honours in Finance"
+ },
+ {
+  "stream": "commerce",
+  "name": "Management Studies (TV)",
+  "code": "022",
+  "intake": 462,
+  "req": "At least 'S' grades for following three subjects at the G.C.E. (Advanced Level) Examination; Business Studies, Economics, Accounting or At least 'S' grades for two subjects given above and the third subject from the subjects given below; Information & Communication Technology, Combined Mathematics, Logic & Scientific Method, Business Statistics, Physics",
+  "shared": true
+ },
+ {
+  "stream": "commerce",
+  "name": "Business Information Systems (Honours) (BIS)",
+  "code": "077",
+  "intake": 80,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Business Information",
+  "req": "At least 'S' grades for following three subjects at the G.C.E. (Advanced Level) Examination; Business Studies, Economics, Accounting or At least 'S' grades for two subjects given above and the third subject from the subjects given below; Information & Communication Technology, Combined Mathematics, Logic & Scientific Method, Business Statistics, Physics"
+ },
+ {
+  "stream": "commerce",
+  "name": "Accounting Information Systems",
+  "code": "127",
+  "intake": 50,
+  "duration": "04 years",
+  "degree": "Bachelor of Business Management Honours in Accounting",
+  "req": "At least a 'S' grade in Accounting and at least 'S' grades for two subjects from the following subjects combinations at the G.C.E. (Advanced Level) Examination; Economics or Business Studies and Business Statistics or Information & Communication Technology"
+ },
+ {
+  "stream": "commerce",
+  "name": "Banking and Insurance",
+  "code": "133",
+  "intake": 50,
+  "duration": "04 years",
+  "degree": "Bachelor of Business Management Honours in Banking",
+  "req": "At least 'S' grades in Accounting and Economics and the third subject from any other subjects within the Commerce Stream at the G.C.E. (Advanced Level) Examination;"
+ },
+ {
+  "stream": "bio",
+  "name": "Medicine",
+  "duration": "05 Years",
+  "req": "At least two 'C' grades and a 'S' grade in Biology, Chemistry and Physics at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "bio",
+  "name": "Dental Surgery",
+  "duration": "05 Years",
+  "req": "At least three 'S' grades in Chemistry, Physics and Biology at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "bio",
+  "name": "Veterinary Science",
+  "duration": "05 Years",
+  "req": "At least three 'S' grades in Chemistry, Physics and Biology at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "bio",
+  "name": "Agricultural Technology & Management",
+  "code": "039",
+  "duration": "04 years",
+  "degree": "Bachelor of Science in Agricultural Technology &",
+  "req": "At least three 'S' grades for one of the following combinations of subjects at the G.C.E. (Advanced Level) Examination. (i) Chemistry; Physics; and Biology (ii) Chemistry; Physics or Mathematics; Biology or Agricultural Science (iii) Chemistry; Biology; Agricultural Science or Mathematics"
+ },
+ {
+  "stream": "bio",
+  "name": "Agriculture",
+  "code": "004",
+  "duration": "University of Jaffna",
+  "req": "At least three 'S' grades for one of the following combinations of subjects at the G.C.E. (Advanced Level) Examination. (i) Chemistry; Physics; and Biology (ii) Chemistry; Physics or Mathematics; Biology or Agricultural Science (iii) Chemistry; Biology; Agricultural Science or Mathematics"
+ },
+ {
+  "stream": "bio",
+  "name": "Agricultural Resource Management and Technology",
+  "code": "093",
+  "intake": 181,
+  "degree": "Bachelor of Science inAgricultural Resource Management",
+  "req": "At least three 'S' grades for one of the following combinations of subjects at the G.C.E. (Advanced Level) Examination; (i) Chemistry; Physics; and Biology (ii) Chemistry; Physics or Mathematics; Biology or Agricultural Science (iii) Chemistry; Biology; Agricultural Science or Mathematics"
+ },
+ {
+  "stream": "bio",
+  "name": "Agribusiness Management",
+  "code": "094",
+  "intake": 78,
+  "duration": "04 years",
+  "degree": "Bachelor of Science in Agribusiness Management",
+  "req": "At least 'S' grades in Biology, Chemistry and the third subject from the following subjects at the G.C.E. (Advanced Level) Examination; Physics, Agricultural Science, Food Technology/ Bio - Resource Technology/ Agro Technology"
+ },
+ {
+  "stream": "bio",
+  "name": "Green Technology",
+  "code": "095",
+  "intake": 72,
+  "duration": "04 years",
+  "degree": "Bachelor of Science in Green Technology",
+  "req": "At least 'S' grades in Biology, Chemistry and the third subject from the following subjects at the G.C.E. (Advanced Level) Examination; Physics, Agricultural Science, Food Technology/Bio - Resource Technology/Agro Technology In addition to that, at least a Credit Pass (C) in English at the G.C.E. (Ordinary Level) Examination."
+ },
+ {
+  "stream": "bio",
+  "name": "Food Science & Nutrition",
+  "code": "005",
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Food Science &",
+  "req": "At least three 'S' grades for one of the following combinations of subjects at the G.C.E. (Advanced Level) Examination. (i) Chemistry; Physics; and Biology (ii) Chemistry; Physics or Mathematics; Biology or Agricultural Science (iii) Chemistry; Biology; Agricultural Science or Mathematics"
+ },
+ {
+  "stream": "bio",
+  "name": "Food Science & Technology",
+  "code": "035",
+  "intake": 220,
+  "degree": "Bachelor of Science Honours in Food Science &",
+  "req": "At least three 'S' grades in Chemistry, Physics and Biology at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "bio",
+  "name": "Ayurveda Medicine and Surgery",
+  "code": "032",
+  "intake": 383,
+  "duration": "05 years",
+  "degree": "Bachelor of Ayurveda Medicine and Surgery (B.A.M.S.)",
+  "req": "At least three 'S' grades in Chemistry, Physics and Biology at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "bio",
+  "name": "Unani Medicine and Surgery",
+  "code": "033",
+  "intake": 89,
+  "duration": "Medium                  :",
+  "degree": "Bachelor of Unani Medicine and Surgery (B.U.M.S.)",
+  "req": "At least three 'S' grades in Chemistry, Physics and Biology at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "bio",
+  "name": "Siddha Medicine and Surgery",
+  "code": "036",
+  "intake": 247,
+  "duration": "06 years [05 academic years and 01-year (final) internship]",
+  "degree": "Bachelor of Siddha Medicine and Surgery (B.S.M.S.)",
+  "req": "At least three 'S' grades in Chemistry, Physics and Biology at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "bio",
+  "name": "Biological Science",
+  "code": "006",
+  "intake": 1683,
+  "degree": "Bachelor of Science in Biological Science",
+  "req": "At least 'S' grades in Biology, Chemistry and the third subject from the following subjects at the G.C.E. (Advanced Level) Examination; Agricultural Science, Higher Mathematics, Mathematics, Combined Mathematics, Physics"
+ },
+ {
+  "stream": "bio",
+  "name": "Applied Sciences (Biological Science)",
+  "code": "007",
+  "intake": 425,
+  "duration": "03 years",
+  "req": "At least 'S' grades in Biology, Chemistry and the third subject from the following subjects at the G.C.E. (Advanced Level) Examination; Agricultural Science, Higher Mathematics, Mathematics, Combined Mathematics, Physics, Names of the Universities and the degree programmes offered by them are given below: Sabaragamuwa University of Sri Lanka, Bachelor of Science (Applied Sciences) in Environmental Sciences and Natural Resources Management, Duration: 03 years Bachelor of Science (Applied Sciences) Honours in Environmental Sciences and Natural Resources Management Duration: 04 years Rajarata University of Sri Lanka, Bachelor of Science in Applied Sciences, Duration: 03 years Bachelor of Science Honours in Applied Sciences Duration: 04 years Bachelor of Science (Joint Major) in Applied Sciences Duration: 04 years Bachelor of Science Honours in Applied Biology Duration: 04 years"
+ },
+ {
+  "stream": "bio",
+  "name": "Health Promotion",
+  "code": "050",
+  "intake": 103,
+  "duration": "03 years",
+  "req": "At least 'S' grades in Biology, Chemistry and the third subject from the following subjects at the G.C.E. (Advanced Level) Examination; Agricultural Science, Higher Mathematics, Mathematics, Combined Mathematics, Physics"
+ },
+ {
+  "stream": "bio",
+  "name": "Nursing",
+  "code": "037",
+  "intake": 573,
+  "req": "At least three 'S' grades in Chemistry, Physics and Biology at the G.C.E. (Advanced Level) Examination. In addition to that, at least an Ordinary Pass (S) in English at the G.C.E. (Ordinary Level) Examination."
+ },
+ {
+  "stream": "bio",
+  "name": "Pharmacy",
+  "code": "051",
+  "intake": 239,
+  "req": "At least a 'C' grade in Chemistry and 'S' grades in Physics and Biology at the G.C.E. (Advanced Level) Examination. In addition to that, at least an Ordinary Pass (S) in English at the G.C.E. (Ordinary Level) Examination."
+ },
+ {
+  "stream": "bio",
+  "name": "Medical Laboratory Sciences",
+  "code": "052",
+  "req": "At least three 'S' grades in Chemistry, Physics and Biology at the G.C.E. (Advanced Level) Examination. In addition to that, at least an Ordinary Pass (S) in English at the G.C.E. (Ordinary Level) Examination."
+ },
+ {
+  "stream": "bio",
+  "name": "Radiography",
+  "code": "053",
+  "intake": 68,
+  "req": "At least three 'S' grades in Chemistry, Physics and Biology at the G.C.E. (Advanced Level) Examination. In addition to that, at least an Ordinary Pass (S) in English at the G.C.E. (Ordinary Level) Examination. The University of Peradeniya offers a 120 credit curriculum leading to a Bachelor of Science in Radiography. Candidates are required to submit the duly certified copy of the original G.C.E. (Ordinary Level) Examination certificate confirming the above grade along with the application for university admission. Failure to submit it will result in rejection of the application for the course of study in Radiography."
+ },
+ {
+  "stream": "bio",
+  "name": "Physiotherapy",
+  "code": "054",
+  "intake": 111,
+  "req": "At least 'S' grades in Physics, Chemistry and the third subject from the following subjects at the G.C.E. (Advanced Level) Examination; Biology, Mathematics, Higher Mathematics, Combined Mathematics In addition to that, at least an Ordinary Pass (S) in English at the G.C.E. (Ordinary Level) Examination."
+ },
+ {
+  "stream": "bio",
+  "name": "Biochemistry & Molecular Biology",
+  "code": "058",
+  "intake": 80,
+  "duration": "03 years",
+  "req": "At least three 'S' grades in Chemistry, Physics and Biology at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "bio",
+  "name": "Fisheries & Marine Sciences",
+  "code": "062",
+  "intake": 150,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Fisheries and Marine",
+  "req": "At least three 'S' grades in Chemistry, Physics and Biology at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "bio",
+  "name": "Environmental Conservation & Management",
+  "code": "055",
+  "intake": 109,
+  "duration": "03 years",
+  "req": "At least 'S' grades in Biology, Chemistry and the third subject from the following subjects at the G.C.E. (Advanced Level) Examination; Physics, Combined Mathematics, Mathematics, Agricultural Science"
+ },
+ {
+  "stream": "bio",
+  "name": "Animal Science & Fisheries",
+  "code": "086",
+  "intake": 74,
+  "duration": "04 years",
+  "degree": "Bachelor of Science in Animal Science & Fisheries",
+  "req": "At least three 'S' grades for one of the following combinations of subjects at the G.C.E. (Advanced Level) Examination; (i) Chemistry, Biology and Physics (ii) Chemistry, Biology and Agricultural Science"
+ },
+ {
+  "stream": "bio",
+  "name": "Food Production & Technology Management",
+  "code": "087",
+  "intake": 140,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Food Production &",
+  "req": "At least three 'S' grades for one of the following combinations of subjects at the G.C.E. (Advanced Level) Examination; (i) Chemistry; Physics; and Biology (ii) Chemistry; Physics or Mathematics; Biology or Agricultural Science (iii) Chemistry; Biology; Agricultural Science or Mathematics"
+ },
+ {
+  "stream": "bio",
+  "name": "Animal Production and Food Technology",
+  "code": "067",
+  "intake": 108,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Animal Production and",
+  "req": "At least 'S' grades in Biology, Chemistry and the third subject from the following subjects at the G.C.E. (Advanced Level) Examination; Agricultural Science, Higher Mathematics, Mathematics, Combined Mathematics, Physics"
+ },
+ {
+  "stream": "bio",
+  "name": "Export Agriculture",
+  "code": "073",
+  "intake": 105,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Export Agriculture",
+  "req": "At least 'S' grades in Biology, Chemistry and the third subject from the following subjects at the G.C.E. (Advanced Level) Examination; Agricultural Science, Higher Mathematics, Mathematics, Combined Mathematics, Physics"
+ },
+ {
+  "stream": "bio",
+  "name": "Aquatic Resources Technology",
+  "code": "088",
+  "intake": 114,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Aquatic Resources",
+  "req": "At least 'S' grades in Biology, Chemistry and the third subject from the following subjects at the G.C.E. (Advanced Level) Examination; Agricultural Science, Higher Mathematics, Mathematics, Combined Mathematics, Physics"
+ },
+ {
+  "stream": "bio",
+  "name": "Occupational Therapy",
+  "code": "115",
+  "intake": 50,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Occupational Therapy",
+  "req": "At least three 'S' grades in Physics, Biology and Chemistry at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "bio",
+  "name": "Optometry",
+  "code": "116",
+  "intake": 60,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Optometry",
+  "req": "At least three 'S' grades in Chemistry, Physics and Biology at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "bio",
+  "name": "Applied Chemistry",
+  "code": "118",
+  "intake": 60,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Applied Chemistry",
+  "req": "At least three 'S' grades in Chemistry, Physics and the third subject from the following subjects at the G.C.E. (Advanced Level) Examination. Biology, Combined Mathematics, Mathematics, Higher Mathematics, Agricultural Science"
+ },
+ {
+  "stream": "bio",
+  "name": "Aquatic Bioresources",
+  "code": "129",
+  "intake": 50,
+  "duration": "03 years",
+  "req": "At least three 'S' grades in Biological Science Stream at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "bio",
+  "name": "Urban Bioresources",
+  "code": "130",
+  "intake": 50,
+  "duration": "03 years",
+  "req": "At least three 'S' grades in Biological Science Stream at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "bio",
+  "name": "Medical Imaging Technology",
+  "code": "138",
+  "intake": 50,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Medical Imaging",
+  "req": "At least three 'S' grades in Physics, Biology and Chemistry at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "bio",
+  "name": "Speech and Hearing Sciences",
+  "code": "083",
+  "intake": 75,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Speech and Hearing",
+  "req": "At least three 'S' grades in Biology, Physics and Chemistry at the G.C.E. (Advanced Level) Examination. In addition to that, at least an Ordinary Pass (S) in English at the G.C.E. (Ordinary Level) Examination."
+ },
+ {
+  "stream": "physical",
+  "name": "Engineering",
+  "code": "008",
+  "intake": 2238,
+  "req": "At least three 'S' grades in Chemistry, Combined Mathematics and Physics at the G.C.E. (Advanced Level) Examination. Fields of specialization available in each university are : University of Peradeniya: Civil Engineering, Chemical & Process Engineering, Computer Engineering, Electrical & Electronic Engineering, Mechanical Engineering, Manufacturing & Industrial Engineering, University of Moratuwa: Biomedical Engineering, Electrical Engineering, Chemical & Process Engineering, Electronic and Telecommunication Engineering Civil Engineering, Mechanical Engineering, Computer Science & Engineering, Materials Science & Engineering, University of Ruhuna: Civil and Environmental Engineering, Electrical and Information Engineering, Mechanical and Manufacturing Engineering, Marine Engineering & Naval Architecture, Computer Engineering, University of Jaffna: Civil Engineering, Electrical and Electronic Engineering, Mechanical Engineering, Computer Engineering, South Eastern University of Sri Lanka:"
+ },
+ {
+  "stream": "physical",
+  "name": "Engineering (EM) - Earth Resources Engineering",
+  "code": "009",
+  "intake": 80,
+  "duration": "04 years",
+  "degree": "Bachelor of the Science of Engineering Honours in Earth",
+  "req": "At least three 'S' grades in Chemistry, Combined Mathematics and Physics at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "physical",
+  "name": "Engineering (TM) - Textile & Apparel Engineering",
+  "code": "010",
+  "intake": 98,
+  "duration": "04 years",
+  "degree": "Bachelor of the Science of Engineering Honours in Textile",
+  "req": "At least three 'S' grades in Chemistry, Combined Mathematics and Physics at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "physical",
+  "name": "Transport Management & Logistics Engineering (TMLE)",
+  "code": "057",
+  "intake": 91,
+  "duration": "04 years",
+  "degree": "Bachelor of the Science of Engineering Honours in",
+  "req": "At least three 'S' grades in Chemistry, Combined Mathematics and Physics at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "physical",
+  "name": "Physical Science",
+  "code": "013",
+  "intake": 2312,
+  "degree": "Bachelor of Science in Physical Science",
+  "req": "At least 'S' grades in following three subjects at the G.C.E. (Advanced Level) Examination and the three subjects must include; 1. Combined Mathematics or Higher Mathematics and 2. Chemistry or Physics and 3. The third subject from the list given below; Agricultural Science, Combined Mathematics, Biology, Higher Mathematics, Chemistry, Physics"
+ },
+ {
+  "stream": "physical",
+  "name": "Computer Science",
+  "code": "012",
+  "intake": 716,
+  "duration": "03 years",
+  "degree": "Bachelor of Science in Computer Science",
+  "req": "At least a 'C' grade in Combined Mathematics or Physics or Higher Mathematics; and At least 'S' grades in two other subjects listed below at the G.C.E. (Advanced Level) Examination; Combined Mathematics, Higher Mathematics, Mathematics, Physics, Chemistry Information & Communication Technology"
+ },
+ {
+  "stream": "physical",
+  "name": "Applied Sciences (Physical Science)",
+  "code": "015",
+  "intake": 778,
+  "duration": "03 years",
+  "req": "At least 'S' grades in following three subjects at the G.C.E. (Advanced Level) Examination and the three subjects must include; 1. Combined Mathematics or Higher Mathematics and 2. Chemistry or Physics and 3. The third subject from the list given below; Agricultural Science, Combined Mathematics, Biology, Higher Mathematics, Chemistry, Physics Information & Communication Technology, Details of the degree programmes under Applied Sciences (Physical Science) in different universities are given below: Rajarata University of Sri Lanka: Bachelor of Science in Applied Sciences, Duration: 03 years Bachelor of Science Honours in Applied Sciences Duration: 04 years Bachelor of Science Honours (Joint Major) in Applied Sciences Duration: 04 years"
+ },
+ {
+  "stream": "physical",
+  "name": "Industrial Statistics & Mathematical Finance",
+  "code": "059",
+  "intake": 121,
+  "duration": "03 years",
+  "req": "At least 'S' grades in Combined Mathematics and any two subjects given below at the G.C.E. (Advanced Level) Examination; - Higher Mathematics - Physics - Chemistry - Information & Communication Technology"
+ },
+ {
+  "stream": "physical",
+  "name": "Statistics & Operations Research",
+  "code": "060",
+  "intake": 79,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Statistics and Operations",
+  "req": "At least 'S' grades in Combined Mathematics and two of the following subjects at the G.C.E. (Advanced Level) Examination; - Biology - Chemistry - Physics - Agricultural Science - Mathematics - Higher Mathematics - Information & Communication Technology"
+ },
+ {
+  "stream": "physical",
+  "name": "Physical Science - Information and Communication Technology (Physical Science",
+  "code": "108",
+  "intake": 156,
+  "duration": "03 years",
+  "req": "At least 'S' grades in Combined Mathematics, Physics and Information & Communication Technology at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "physical",
+  "name": "Artificial Intelligence",
+  "code": "117",
+  "intake": 50,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Artificial Intelligence",
+  "req": "At least a 'C' grade in Combined Mathematics or Physics or Higher Mathematics; and At least 'S' grades in two other subjects listed below at the G.C.E. (Advanced Level) Examination; Combined Mathematics, Higher Mathematics, Mathematics, Physics, Chemistry Information & Communication Technology"
+ },
+ {
+  "stream": "physical",
+  "name": "Electronics and Computer Science",
+  "code": "119",
+  "intake": 80,
+  "duration": "03 years",
+  "req": "At least a 'C' grade in Combined Mathematics or Physics or Higher Mathematics and; Should have passed the three subjects at the G.C.E. (Advanced Level) Examination including Physics and Combined Mathematics or Higher Mathematics and the third subject from the list given below, Chemistry, Combined Mathematics, Higher Mathematics Information & Communication Technology"
+ },
+ {
+  "stream": "physical",
+  "name": "Data Science",
+  "code": "136",
+  "intake": 65,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Data Science",
+  "req": "At least a 'C' grade in Combined Mathematics or Physics or Higher Mathematics; and At least 'S' grades for two of the following subjects at the G.C.E. (Advanced Level) Examination; Combined Mathematics, Physics, Higher Mathematics, Chemistry Information & Communication Technology In addition to that, the candidates should have obtained at least a Credit Pass (C) in English at the G.C.E. (Ordinary Level) Examination."
+ },
+ {
+  "stream": "physical",
+  "name": "Electronic and Intelligent Systems Engineering",
+  "code": "143",
+  "intake": 50,
+  "duration": "04 years",
+  "degree": "Bachelor of the Science of Engineering Honours in",
+  "req": "At least three 'S' grades in Combined Mathematics, Physics and Chemistry at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "etech",
+  "name": "Engineering Technology (ET)",
+  "code": "102",
+  "intake": 1331,
+  "req": "At least 'S' grades for Engineering Technology (ET), Science for Technology (SFT) and for third subject from among; Economics, Geography, Home Economics, English, Communication and Media Studies Information & Communication Technology, Art, Business Studies, Agricultural Science, Accountancy, Mathematics, Bachelor of Engineering Technology Honours [BET(Hons)] degree programme is available in following Universities; University of Sri Jayewardenepura, Bachelor of Engineering Technology Honours University of Kelaniya, Bachelor of Engineering Technology Honours University of Jaffna, Bachelor of Engineering Technology Honours University of Ruhuna, Bachelor of Engineering Technology Honours Rajarata University of Sri Lanka, Bachelor of Engineering Technology Honours Wayamba University of Sri Lanka, Bachelor of Engineering Technology Honours"
+ },
+ {
+  "stream": "biotech",
+  "name": "Biosystems Technology (BST)",
+  "code": "103",
+  "intake": 1320,
+  "req": "At least 'S' grades for Biosystems Technology (BST), Science for Technology (SFT) and for th ird subject from among; Economics, Geography, Home Economics, English, Communication and Media Studies Information & Communication Technology, Art, Business Studies, Agricultural Science, Accountancy, Mathematics, Bachelor of Biosystems Technology Honours [BBST(Hons)] degree programme is available in following universities; University of Sri Jayewardenepura, Bachelor of Biosystems Technology Honours, University of Jaffna, Bachelor of Biosystems Technology Honours in Commercial Green Farming Bachelor of Biosystems Technology Honours in Food Production Eastern University, Sri Lanka Bachelor of Biosystems Technology Honours in Agricultural Technology and Entrepreneurship South Eastern University of Sri Lanka, Bachelor of Biosystems Technology Honours in Agricultural Technology Rajarata University of Sri Lanka, Bachelor of Biosystems Technology Honours, Wayamba University of Sri Lanka, Bachelor of Biosystems Technology Honours"
+ },
+ {
+  "stream": "any",
+  "name": "Information Technology (IT)",
+  "code": "026",
+  "intake": 251,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Information Technology",
+  "req": "Three passes including at least a 'C' grade in one of the following subjects at the G.C.E. (Advanced Level) Examination; Higher Mathematics, Combined Mathematics, Mathematics, Physics"
+ },
+ {
+  "stream": "any",
+  "name": "Management and Information Technology (MIT)",
+  "code": "027",
+  "intake": 119,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Management & Information",
+  "req": "Having obtained at least a 'C' grade in one of the subjects; Higher Mathematics, Combined Mathematics, Mathematics or Physics (i). Three subjects at the G.C.E. (Advanced Level) Examination in Biological Science Stream or Physical Science Stream; or (ii). Two subjects from the Biological Science Stream or Physical Science Stream and Information & Communication Technology as the third subject. In addition to that, candidates should have satisfied the following requirements at the G.C.E. (Ordinary Level) Examination; (a) At least a Very Good Pass (B) in Mathematics (b) At least a Credit Pass (C) in English 40% from the proposed intake of this course of study will be selected from the Biological Science Stream and the remaining will be selected from other relevant subject combinations."
+ },
+ {
+  "stream": "any",
+  "name": "Quantity Surveying",
+  "code": "011",
+  "intake": 152,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Quantity Surveying",
+  "req": "Should have obtained a minimum of 'S' grade in at least one of the following subjects at the G.C.E.(Advanced Level) Examination; Combined Mathematics, Higher Mathematics and other subject/subjects from the following list; Accounting, Economics, Business Statistics, Business Studies, Physics, Chemistry Information & Communication Technology In addition to that, candidates should have satisfied the following requirements at the G.C.E. (Ordinary Level) Examination; (a) At least a Credit Pass (C) in Mathematics (b) At least an Ordinary Pass (S) in Science (c) At least a Credit Pass (C) in English Language"
+ },
+ {
+  "stream": "any",
+  "name": "Surveying Science",
+  "code": "014",
+  "intake": 165,
+  "duration": "04 years",
+  "degree": "Bachelor of Science in Surveying Science",
+  "req": "At least 'S' grades in Physics, Combined Mathematics and in any other subject available at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "any",
+  "name": "Urban Informatics and Planning",
+  "code": "030",
+  "intake": 88,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Urban Informatics and Planning",
+  "req": "I At least Ordinary Passes (S) in three subjects from the following subjects at the G.C.E. (Advanced Level) Examination. Combined Mathematics, Chemistry, Physics, Biology or II One or two subject/s from the above and the other subject/ subjects from the following subjects. Accounting Geography, Agricultural Science Higher Mathematics, Business Studies Logic & Scientific Methods Business Statistics, Mathematics Information & Communication Biosystems Technology Technology Science for Technology, Economics Engineering Technology, Political Science In addition to that, candidates should have satisfied the following requirements at the G.C.E. (Ordinary Level) Examination; (a) At least a Very Good Pass (B) in English (b) At least a Credit Pass (C) in Mathematics"
+ },
+ {
+  "stream": "any",
+  "name": "Architecture",
+  "code": "023",
+  "intake": 100,
+  "duration": "05 years",
+  "degree": "Bachelor of Architecture",
+  "req": "A candidate should have obtained at least 'S' passes at the G.C.E. (Advanced Level) Examination in; (i) At least one of the following subjects; Art, Chemistry, Biology, Higher Mathematics, Physics, Combined Mathematics, Geography and (ii) The other subject/ subjects from the following list; Accounting Mathematics, Hindu Civilization, Sanskrit, Business Statistics German, Islamic Civilization Information & Communication, Greek & Roman Civilization Technology, Political Science, Arabic, English, History, Sinhala Business Studies, Communication & Media Studies Japanese, Christian Civilization, Economics, Hindi, Pali, Buddhist Civilization, French, Home Economics, Tamil, Chinese, Agricultural Science, Logic & Scientific Method Korean In addition, candidates must fulfill the following requirements; (a) At least an Ordinary Pass (S) in English at the G.C.E. (Ordinary Level) Examination (b) At least a Credit Pass (C) in Mathematics at the G.C.E. (Ordinary Level) Examination or an Ordinary Pass (S) in Mathematics at the G.C.E. (Advanced Level) Examination (c) Passed the Aptitude Test, which will be held by the University of Moratuwa"
+ },
+ {
+  "stream": "any",
+  "name": "Fashion Design & Product Development",
+  "code": "034",
+  "intake": 79,
+  "duration": "04 years",
+  "degree": "Honours Degree in Bachelor of Design (B Des Hons)",
+  "req": "At least 'S' grades in any three subjects at the G.C.E. (Advanced Level) Examination. In addition to that, candidates must fulfill the following requirements; (a) At least a Credit Pass (C) in English, Mathematics and Science at the G.C.E. (Ordinary Level) Examination. (b) Pass the Aptitude Test which will be conducted by the University of Moratuwa."
+ },
+ {
+  "stream": "any",
+  "name": "Landscape Architecture",
+  "code": "097",
+  "intake": 81,
+  "duration": "University of Moratuwa will publish a press notice calling for applications to sit the aptitude",
+  "degree": "Bachelor of Landscape Architecture",
+  "req": "A candidate should have obtained at least 'S' passes at the G.C.E. (Advanced Level) Examination in; (i) At least one of the following subjects; Art, Geography, Higher Mathematics, Biology, Physics, Agricultural Science, Chemistry, Combined Mathematics and (ii) The other subject/ subjects from the following list; Accounting Hindu Civilization, Arabic History, Buddhist Civilization, Home Economics, Business Statistics, Islamic Civilization, Business Studies, Japanese, Chinese Logic & Scientific Method, Greek & Roman Civilization Political Science Economics Pali, Mathematics Sanskrit, English Sinhala, French, Communication & Media Studies, German Information & Communication, Tamil Technology, Christian Civilization Korean, Hindi In addition, candidates must fulfill the following requirements; (a) At least an Ordinary Pass (S) in English at the G.C.E. (Ordinary Level) Examination (b) At least a Credit Pass (C) in Mathematics at the G.C.E. (Ordinary Level) Examination or an Ordinary Pass (S) in Mathematics at the G.C.E. (Advanced Level) Examination (c) Passed the Aptitude Test, which will be conducted by the University of Moratuwa"
+ },
+ {
+  "stream": "any",
+  "name": "Design",
+  "code": "024",
+  "intake": 87,
+  "duration": "This course of study offers following three fields of specialization, and the selection of",
+  "degree": "Bachelor of Design Honours",
+  "req": "At least 'S' grades in any three subjects at the G.C.E. (Advanced Level) Examination. In addition to that, candidates must fulfill the following requirements; (a) At least an Ordinary Pass (S) in English at the G.C.E. (Ordinary Level) Examination (b) At least a Credit Pass (C) in Mathematics at the G.C.E. (Ordinary Level) Examination or an Ordinary Pass (S) in Mathematics at the G.C.E. (Advanced Level) Examination (c) At least a Credit Pass (C) in Science at the G.C.E. (Ordinary Level) Examination (d) Passed the Aptitude Test, which will be conducted by the University of Moratuwa"
+ },
+ {
+  "stream": "any",
+  "name": "Law",
+  "code": "025",
+  "intake": 495,
+  "duration": "04 years",
+  "degree": "Bachelor of Laws",
+  "req": "At least two 'C' grades and one 'S' grade in three subjects selected as follows at the G.C.E. (Advanced Level) Examination; (a) Three subjects from the following list; Accounting, Political Science, Agricultural Science, Geography, Biology, Higher Mathematics, Business Statistics, History, Business Studies, Logic & Scientific Method, Chemistry, Economics, Physics Mathematics/Combined Mathematics Communication & Media Studies Information & Communication Technology or (b) One or two subjects from the above list and the other subject/ subjects from the following list; Buddhism/ Buddhist Civilization Islam/ Islamic Civilization Christianity/ Christian Civilization Chinese Greek & Roman Civilization, English, Japanese, French, Pali, German, Sanskrit, Arabic, Sinhala, Hindi, Tamil, Russian, Hinduism/ Hindu Civilization Korean In addition to that, candidates should have satisfied the following requirements at the G.C.E. (Ordinary Level) Examination; (i) At least a Credit Pass (C) in English (ii) At least a Credit Pass (C) in Sinhala or Tamil"
+ },
+ {
+  "stream": "any",
+  "name": "Facilities Management",
+  "code": "056",
+  "intake": 81,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Facilities Management",
+  "req": "Candidates should have fulfilled the relevant minimum qualifications indicated under one of the following two categories at the G.C.E. (Advanced Level) Examination. Category (A), Should have obtained at least 'S' grades in Chemistry, Combined Mathematics and Physics at the G.C.E. (Advanced Level) Examination. Category (B), Should have obtained at least 'S' grades in Business Studies, Economics and Accounting at the G.C.E. (Advanced Level) Examination; or Should have obtained at least 'S' grades for two subjects including Accounting from the above Category (B) and the other subject from the following subjects. Agricultural Science, Geography, German, Combined Mathematics, History, Political Science, English, Logic & Scientific Methods, French, Physics Information & Communication Technology, Korean In addition to fulfilling the minimum requirements under one of the above two categories, the candidates should have satisfied the following requirements at the G.C.E. (Ordinary Level) Examination; (a) At least a Credit Pass (C) in English (b) At least a Credit Pass (C) in Mathematics (c) At least a Credit Pass (C) in Science"
+ },
+ {
+  "stream": "any",
+  "name": "Management and Information Technology (SEUSL)",
+  "code": "079",
+  "intake": 170,
+  "duration": "03 years",
+  "degree": "Bachelor of Science in Management and Information",
+  "req": "At least 'S' grades in any three subjects at the G.C.E. (Advanced Level) Examination. This degree programme has combined course units of Management and Information Technology."
+ },
+ {
+  "stream": "any",
+  "name": "Science and Technology",
+  "code": "064",
+  "intake": 107,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours  in Science & Technology",
+  "req": "At least 'S' grades in Biology, Chemistry and the third subject from the following subjects at the G.C.E. (Advanced Level) Examination; Agricultural Science, Higher Mathematics, Mathematics, Combined Mathematics, Physics or At least 'S' grades in following three subjects at the G.C.E. (Advanced Level) Examination and the three subjects must include; 1. Combined Mathematics or Higher Mathematics and 2. Chemistry or Physics and 3. The third subject from the list given below; Agricultural Science, Combined Mathematics, Biology, Higher Mathematics, Chemistry, Physics"
+ },
+ {
+  "stream": "any",
+  "name": "Computer Science & Technology",
+  "code": "065",
+  "intake": 101,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Computer Science and",
+  "req": "At least 'S' grades in Biology, Chemistry and the third subject from the following subjects at the G.C.E. (Advanced Level) Examination; Higher Mathematics, Mathematics, Combined Mathematics, Physics or At least 'S' grades in following three subjects at the G.C.E. (Advanced Level) Examination and the three subjects must include; 1. Combined Mathematics or Higher Mathematics and 2. Chemistry or Physics and 3. The third subject from the list given below; Combined Mathematics, Biology, Higher Mathematics, Chemistry, Physics Information & Communication Technology"
+ },
+ {
+  "stream": "any",
+  "name": "Entrepreneurship and Management",
+  "code": "066",
+  "intake": 101,
+  "duration": "04 years",
+  "degree": "Bachelor of Business Management Honours in",
+  "req": "At least 'S' grades in any three subjects in the Commerce Stream or Biological Science Stream or Physical Science Stream at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "any",
+  "name": "Industrial Information Technology",
+  "code": "075",
+  "intake": 100,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Industrial Information",
+  "req": "At least a 'C' grade in Combined Mathematics or Physics or Information & Communication Technology at the G.C.E. (Advanced Level) Examination; and 'S' grades for any other two subjects available at the G.C.E. (Advanced Level) Examination. In addition to that, candidates should have satisfied the following requirements at the G.C.E. (Ordinary Level) Examination; (i) At least a Credit Pass (C) in English (ii) At least a Credit Pass (C) in Mathematics"
+ },
+ {
+  "stream": "any",
+  "name": "Mineral Resources and Technology",
+  "code": "076",
+  "intake": 106,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Mineral Resources and",
+  "req": "At least 'S' grades for one of the following combinations of subjects at the G.C.E. (Advanced Level) Examination. (1). Biology, Chemistry, Physics (2). Combined Mathematics, Chemistry, Physics"
+ },
+ {
+  "stream": "any",
+  "name": "Hospitality, Tourism and Events Management",
+  "code": "090",
+  "intake": 107,
+  "duration": "04 years",
+  "degree": "Bachelor of Business Management Honours in Hospitality,",
+  "req": "At least 'S' grades in any three subjects in the Commerce Stream or Biological Science Stream or Physical Science Stream at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "any",
+  "name": "Physical Education",
+  "code": "081",
+  "intake": 150,
+  "duration": "04 years",
+  "req": "At least 'S' grades in any three subjects at the G.C.E. (Advanced Level) Examination. In addition, candidates should have passed the Practical Test conducted in common to the courses of study in 'Physical Education', 'Sports Science & Management' and 'Sports Science'."
+ },
+ {
+  "stream": "any",
+  "name": "Sports Science & Management",
+  "code": "082",
+  "intake": 178,
+  "duration": "04 years",
+  "req": "At least 'S' grades in any three subjects at the G.C.E. (Advanced Level) Examination. In addition, candidates should have passed the Practical Test conducted in common to the courses of study in 'Sports Science & Management', 'Sports Science' and 'Physical Education'."
+ },
+ {
+  "stream": "any",
+  "name": "Sports Science",
+  "code": "141",
+  "intake": 50,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Sports Science",
+  "req": "At least 'S' grades in any three subjects at the G.C.E. (Advanced Level) Examination. In addition, candidates should have passed the Practical Test conducted in common to the courses of study in 'Sports Science', 'Sports Science & Management' and 'Physical Education'."
+ },
+ {
+  "stream": "any",
+  "name": "Information Technology & Management",
+  "code": "091",
+  "intake": 127,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Information Technology",
+  "req": "The candidates should have passed the three subjects with at least 'C' grades in two of the following subjects at the G.C.E. (Advanced Level) Examination. Higher Mathematics, Chemistry, Combined Mathematics, Accounting, Mathematics, Business Statistics, Physics Information & Communication Technology In addition to that, candidates should have satisfied the following requirements at the G.C.E. (Ordinary Level) Examination. (i) At least a Credit Pass (C) in English (ii) At least a Credit Pass (C) in Mathematics"
+ },
+ {
+  "stream": "any",
+  "name": "Tourism & Hospitality Management",
+  "code": "092",
+  "intake": 181,
+  "duration": "04 years",
+  "req": "At least three 'S' grades for one of the following combinations of subjects at the G.C.E. (Advanced Level) Examination; (i) Any three subjects in the Commerce, Biological Science and Physical Science Streams (ii) At least one of the following subjects and any other two subjects in the Arts Stream selected according to the conditions specified in the Section 2.2.1.1 of this handbook. Economics, Geography, Business Statistics"
+ },
+ {
+  "stream": "any",
+  "name": "Information Systems",
+  "code": "096",
+  "intake": 350,
+  "duration": "03 years",
+  "req": "At least a 'C' grade in Combined Mathematics or Physics or Information & Communication Technology at the G.C.E. (Advanced Level) Examination; and 'S' grades for any other two subjects available at the G.C.E. (Advanced Level) Examination. In addition to that, candidates should have satisfied the following requirements at the G.C.E. (Ordinary Level) Examination; (i) At least a Credit Pass (C) in English (ii) At least a Credit Pass (C) in Mathematics"
+ },
+ {
+  "stream": "any",
+  "name": "Translation Studies",
+  "code": "098",
+  "intake": 155,
+  "duration": "04 years",
+  "req": "Should have passed three subjects with at least a 'C' grade for Sinhala or Tamil at the G.C.E. (Advanced Level) Examination; In addition, candidates must fulfill the following requirments; (i). At least 'B' grades for one of the following subject combinations at the G.C.E. (Ordinary Level) Examination; (a) Sinhala Language & Lit. and English (b) Tamil Language & Lit. and English or (ii). At least a 'S' grade for English Language at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "any",
+  "name": "Film & Television Studies",
+  "code": "100",
+  "intake": 50,
+  "duration": "The University of Kelaniya will publish a press notice calling for applications to sit the",
+  "degree": "Bachelor of Arts Honours in Film & Television Studies",
+  "req": "At least 'S' grades in any three subjects at the G.C.E. (Advanced Level) Examination. In addition, candidates should have passed the Aptitude Test, which will be conducted by the University of Kelaniya based on specific skills in Film & Television. Therefore, the candidates who are interested in Film & Television disciplines and posses specific skills are expected to apply. The Aptitude Test may consist of either an interview, practical test or a written test or of all three components as decided by the University."
+ },
+ {
+  "stream": "any",
+  "name": "Project Management",
+  "code": "101",
+  "intake": 101,
+  "req": "The candidates should have passed the three subjects with at least 'C' grades in two of the following subjects at the G.C.E. (Advanced Level) Examination; Accounting Mathematics/Combined Mathematics Business Studies, Biology, Business Statistics, Agricultural Science, Economics, Engineering Technology, Geography, Biosystems Technology Information & Communication, Technology"
+ },
+ {
+  "stream": "any",
+  "name": "Information and Communication Technology (ICT)",
+  "code": "038",
+  "intake": 285,
+  "duration": "03 years",
+  "req": "At least a 'C' grade in Combined Mathematics or Physics or Information & Communication Technology at the G.C.E. (Advanced Level) Examination; and 'S'grades for any other two subjects available at the G.C.E. (Advanced Level) Examination. In addition to that, candidates should have satisfied the following requirements at the G.C.E. (Ordinary Level) Examination; (i) At least a Credit Pass (C) in English (ii) At least a Credit Pass (C) in Mathematics"
+ },
+ {
+  "stream": "any",
+  "name": "Software Engineering",
+  "code": "099",
+  "intake": 186,
+  "duration": "04 years",
+  "req": "A candidate should have obtained at least 'S' grades in Combined Mathematics, Physics and third subject from the following list at the G.C.E. (Advanced Level) Examination; Chemistry, Higher Mathematics Information & Communication Technology"
+ },
+ {
+  "stream": "any",
+  "name": "Food Business Management",
+  "code": "107",
+  "intake": 135,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Food Business Management",
+  "req": "Candidates should have fulfilled the relevant minimum qualifications indicated under one of the following two categories at the G.C.E. (Advanced Level) Examination. Category (A), Should have sat for the G.C.E. (Advanced Level) Examination from Biological Science Stream or Physical Science Stream and obtained at least 'S' grades for any three subjects from Chemistry, Biology, Physics, Combined Mathematics or Agriculture. Category (B), Should have sat for the G.C.E. (Advanced Level) Examination from Commerce Stream and obtained at least 'S' grades for Business Studies, Economics and Accounting. 50% of the total number of students admitted for this programme will be selected from Category (A) where as remaining 50% will be selected from category (B). In addition to that, candidates should have obtained at least Credit Passes (C) in English, Mathematics and Science at the G.C.E. (Ordinary Level) Examination."
+ },
+ {
+  "stream": "any",
+  "name": "Marine and Freshwater Sciences",
+  "code": "106",
+  "intake": 100,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Marine and Freshwater",
+  "req": "At least 'S' grades for the three subjects in one of the following combinations of subjects at the G.C.E. (Advanced Level) Examination; (i) Chemistry, Physics and Biology or (ii) Chemistry, Physics and Combined Mathematics"
+ },
+ {
+  "stream": "any",
+  "name": "Business Science",
+  "code": "109",
+  "intake": 150,
+  "duration": "04 years",
+  "degree": "Bachelor of Business Science Honours",
+  "req": "At least 'S' grades in the three subjects in Physical Science Stream or Commerce Stream at the G.C.E. (Advanced Level) Examination or At least 'S' grades in the two subjects in Physical Science Stream or Commerce Stream and at least 'S' grade in Information & Communication Technology as the third subject at the G.C.E. (Advanced Level) Examination. In addition to the above, candidates should have obtained at least a Credit Pass (C) in Mathematics at the G.C.E. (Ordinary Level) Examination."
+ },
+ {
+  "stream": "any",
+  "name": "Financial Engineering",
+  "code": "110",
+  "intake": 80,
+  "duration": "04 years",
+  "degree": "Bachelor of Business Management Honours in Financial",
+  "req": "At least 'S' grades in Economics, Accounting and one of the following subjects at the G.C.E. (Advanced Level) Examination; Business Studies, Combined Mathematics Information & Communication Technology History Business Statistics, Political Science, Agricultural Science, Physics, Geography, Logic & Scientific Method In addition to that, candidates should have satisfied the following requirements at the G.C.E. (Ordinary Level) Examination; (i) At least a Credit Pass (C) in English (ii) At least a Credit Pass (C) in Mathematics"
+ },
+ {
+  "stream": "any",
+  "name": "Geographical Information Science",
+  "code": "111",
+  "intake": 75,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Geographical",
+  "req": "At least 'S' grades in any three subjects in the Arts Stream selected according to the conditions specified in the Section 2.2.1.1 of this handbook, Biological Science Stream or Physical Science Stream at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "any",
+  "name": "Financial Mathematics and Industrial Statistics",
+  "code": "113",
+  "intake": 50,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Financial Mathematics",
+  "req": "At least 'S' grades for Combined Mathematics and any other two subjects at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "any",
+  "name": "Human Resource Development",
+  "code": "114",
+  "intake": 85,
+  "duration": "04 years",
+  "degree": "Bachelor of Business Management Honours in Human",
+  "req": "At least 'S' grades in any three subjects at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "any",
+  "name": "Financial Economics",
+  "code": "131",
+  "intake": 50,
+  "duration": "04 years",
+  "degree": "Bachelor of Arts Honours in Financial Economics",
+  "req": "At least a 'B' grade in Economics and at least 'S' grades for any other two subjects in Art Stream or Commerce Stream at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "any",
+  "name": "English Language & Applied Linguistics",
+  "code": "132",
+  "intake": 50,
+  "duration": "04 years",
+  "degree": "Bachelor of Arts Honours in English Language &",
+  "req": "At least 'S' grades in any three subjects at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "any",
+  "name": "Creative Music Technology and Production",
+  "code": "134",
+  "intake": 50,
+  "duration": "04 years",
+  "degree": "Bachelor of Arts Honours in Creative Music",
+  "req": "At least 'S' grades in any three subjects at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "any",
+  "name": "Plantation Management and Technology",
+  "code": "135",
+  "intake": 216,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Plantation Management",
+  "req": "At least three 'S' grades for one of the following combinations of subjects at the G.C.E. (Advanced Level) Examination; (1). Biology, Chemistry, Physics or Agricultural Science (2). Combined Mathematics, Chemistry, Physics"
+ },
+ {
+  "stream": "any",
+  "name": "Primary Education",
+  "code": "137",
+  "intake": 125,
+  "duration": "04 years",
+  "degree": "Bachelor of Education Honours in Primary Education",
+  "req": "At least 'S' grades in any three subjects at the G.C.E. (Advanced Level) Examination."
+ },
+ {
+  "stream": "any",
+  "name": "Polymer Science and Industrial Management",
+  "code": "139",
+  "intake": 50,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Polymer Science and",
+  "req": "At least three 'S' grades for one of the following combinations of subjects at the G.C.E. (Advanced Level) Examination; (1). Biology, Physics, Chemistry (2). Combined Mathematics, Physics, Chemistry"
+ },
+ {
+  "stream": "any",
+  "name": "Geographical Information Systems",
+  "code": "142",
+  "intake": 50,
+  "duration": "04 years",
+  "degree": "Bachelor of Science Honours in Geographical",
+  "req": "At least 'S' grades in any three subjects in the Arts Stream selected according to the conditions specified in the Section 2.2.1.1 of this handbook, Biological Science Stream or Physical Science Stream at the G.C.E. (Advanced Level) Examination."
+ }
+]

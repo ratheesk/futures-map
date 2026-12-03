@@ -52,7 +52,7 @@ for a job, course or field.
 | Canada NOC 2021 V1.0 | 33k example titles | OGL Canada |
 | UGC Student Handbook 2025/2026 | 124 degree courses, universities, A/L streams | public document |
 | TVEC TVET Guide 2026 (nvq.gov.lk) | 525 courses, 8,442 offerings by district and level | public register |
-| `data/sl/gov-routes.json` | 31 government and professional routes | **hand-written seed, needs review** |
+| `data/sl/gov-routes.json` | 33 public-service and professional routes, each with who can apply, age and source | checked 2026-12-03 against official notices |
 
 After normalising and removing duplicates and plurals, **118,539 unique titles** remain
 (onet 36,969 · esco 30,376 · noc 21,053 · ons 20,533 · census 9,608). 70,952 of them have their own description.
@@ -76,6 +76,7 @@ bash scripts/fetch-sources.sh     # downloads into data/raw/ (about 120 MB)
 node scripts/fetch-nvq.mjs        # TVEC register, one page per sector
 node scripts/fetch-esco.mjs       # ESCO API, slow (~40 min); some pages 500 and fall back to one record at a time
 node scripts/parse-ugc.mjs        # handbook -> data/ugc-courses.json
+node scripts/parse-ugc-reqs.mjs   # handbook section 2.2 -> data/ugc-reqs.json (entry rules)
 python scripts/build.py           # -> app/data/jobs.json + meta.json
 ```
 
@@ -86,6 +87,15 @@ python scripts/build.py           # -> app/data/jobs.json + meta.json
 - **Machines & Making is the biggest world (45k)** because the US and UK indexes list thousands of
   factory roles. That reflects the data, not the size of the field in Sri Lanka.
 - **Routes are a guide.** Courses link to job families, not to guaranteed jobs.
-- **`gov-routes.json` gives entry levels only** (after O/L, after A/L, after a degree) and must be
-  checked by someone who follows these exams. Subjects, grades, ages and dates change with each Gazette.
+- **What was checked (2026-12-03):** every public-service route against the current Gazette or the
+  institution's own notice (29 confirmed; 4 shown with a yellow "not yet confirmed" warning: Principals'
+  Service, Development Officers, soldiers/sailors/airmen, Public Health Midwife; Samurdhi Officer was
+  removed, no current notice). Degree entry rules are quoted from the UGC Handbook 2025/26 section 2.2
+  (103 of 121 courses; the rest point to the handbook), with the 16 aptitude-test courses flagged.
+  Rules change with each Gazette: **recheck `gov-routes.json` before every exhibition.**
+- **TVEC "Upto O/L"** is read as "studied up to O/L, no pass needed". The register supports this (it lists
+  "Pass O/L" separately) but TVEC publishes no definition.
+- **Removed for a school audience:** 284 titles (sex industry, drug dealing, gambling, cannabis, fortune
+  telling): `NOT_FOR_SCHOOLS` in `build.py`.
+- **Descriptions come from US (O*NET) and EU (ESCO) sources** and can mention rules from those countries.
 - English only so far. Tamil and Sinhala are the obvious next step.
